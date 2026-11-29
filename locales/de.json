@@ -1,9 +1,39 @@
 {
+ "00ba094e48989721": {
+  "src": "What it holds",
+  "t": "Inhalt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "0165688353ca8107": {
+  "src": "confidence",
+  "t": "confidence",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "03688ba6aa340b87": {
   "src": "FAQ",
   "t": "FAQ",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "03d5690931785899": {
+  "src": "<0>Competitive and landscape intelligence:</0> asset ↔ sponsor ↔ trial maps across a therapeutic area, with comparator and background drugs told apart from the sponsor's own asset.",
+  "t": "<0>Wettbewerbs- und Marktanalyse:</0> Zuordnungen Asset ↔ Sponsor ↔ Studie über ein Therapiegebiet hinweg, bei denen Vergleichs- und Hintergrundpräparate vom eigenen Asset des Sponsors unterschieden werden.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "0484b43d33491569": {
+  "src": "Estimated primary completion date of the trial.",
+  "t": "Geschätztes Primary-Completion-Datum der Studie.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "056e687d5bad71ba": {
+  "src": "The snapshot is rebuilt every month and a purchase downloads the latest one. The current edition is {0}, refreshed on {1}. Each archive carries scope_manifest.json, which records its edition date, scope and counts, and every build fails if the packaged files do not match that manifest.",
+  "t": "Der Snapshot wird jeden Monat neu erstellt, und jeder Kauf lädt den neuesten herunter. Die aktuelle Ausgabe ist {0}, aktualisiert am {1}. Jedes Archiv enthält scope_manifest.json mit Datum, Umfang und Zählwerten der Ausgabe, und jeder Build schlägt fehl, wenn die gepackten Dateien nicht mit diesem Manifest übereinstimmen.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "05706360ea467452": {
   "src": "<0>{1} forward catalysts</0> ({2} linked to the trial sponsor's own ticker) with confidence grade + source URL per row.",
@@ -21,17 +51,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "08431becad2c03d6": {
+  "src": "Kick the tires first — explore the <0>free {1}-catalyst sample</0> on <2>Kaggle</2> or <3>Hugging Face</3>, or download the CSV files directly: the <4>catalyst calendar</4> and the <5>asset linkage rows</5> behind it.",
+  "t": "Erst testen — sehen Sie sich die <0>kostenlosen Beispieldaten mit {1} Katalysatoren</0> auf <2>Kaggle</2> oder <3>Hugging Face</3> an, oder laden Sie die CSV-Dateien direkt herunter: den <4>Katalysatorkalender</4> und die zugehörigen <5>Asset-Verknüpfungszeilen</5>.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "08a3763e21157253": {
   "src": "Sponsor directory",
   "t": "Sponsor-Verzeichnis",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "090b96eb4b1d4a81": {
+  "src": "What the license allows",
+  "t": "Was die Lizenz erlaubt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "09c5b30fbc993c4d": {
   "src": "As disclosed",
   "t": "Laut Offenlegung",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "0ac974875a8c1c47": {
+  "src": "Granularity of event_date: day, month, quarter, half or year.",
+  "t": "Granularität von event_date: Tag, Monat, Quartal, Halbjahr oder Jahr.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "0ae3598327eca192": {
   "src": "Active, industry-sponsored, Phase {0} interventional trials in cardiometabolic, oncology and immunology: <1>{2} trials</1> resolved to <3>{4} assets</3>, <5>{6}</5> of them the sponsor's own asset linked to a listed ticker, plus <7>{8} forward catalysts</7>, <9>{10}</9> of them linked to <11>{12} listed sponsors</11>. CSV + JSON with a scope manifest. Phase {13} and more areas are the roadmap.",
@@ -53,11 +101,23 @@
   "src": "CSA stitches <0>ClinicalTrials.gov</0>, <1>openFDA</1>, <2>SEC EDGAR</2>, and FDA substance identity into one <3>asset ↔ sponsor ↔ ticker</3> graph — with a forward catalyst calendar. Anyone can pull one registry; the <4>join</4> is the product.",
   "t": "CSA verbindet <0>ClinicalTrials.gov</0>, <1>openFDA</1>, <2>SEC EDGAR</2> und die FDA-Substanzidentität zu einem <3>Asset ↔ Sponsor ↔ Ticker</3>-Graphen — mit einem Kalender bevorstehender Katalysatoren. Ein einzelnes Register kann jeder abrufen; die <4>Verknüpfung</4> ist das Produkt."
  },
+ "0bf268a65685a153": {
+  "src": "openFDA",
+  "t": "openFDA",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0bfc71a1a50a66b5": {
   "src": "One-time snapshot · CSV + JSON · public-domain sources · edition {0}",
   "t": "Einmaliger Snapshot · CSV + JSON · gemeinfreie Quellen · Ausgabe {0}",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "0c5ba882eee23ee6": {
+  "src": "Who it is for",
+  "t": "Für wen es gedacht ist",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "0c63bdfc95a615fb": {
   "src": "Catalyst directory",
@@ -65,11 +125,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "0d024ea75ce0b40d": {
+  "src": "Free sample: catalyst calendar ({0} catalysts)",
+  "t": "Kostenlose Beispieldaten: Katalysatorkalender ({0} Katalysatoren)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0d6d7ee9606ecb18": {
   "src": "Active, industry-sponsored, Phase {0} interventional trials in cardiometabolic, oncology and immunology: <1>{2} trials</1> resolved to <3>{4} assets</3>, <5>{6}</5> of them the sponsor's own asset linked to a listed ticker, plus <7>{8} forward catalysts</7> across <9>{10} sponsors</9>. CSV + JSON with a scope manifest. Phase {11} and more areas are the roadmap.",
   "t": "Aktive, von der Industrie gesponserte interventionelle Phase-{0}-Studien in den Bereichen Kardiometabolik, Onkologie und Immunologie: <1>{2} Studien</1>, aufgelöst zu <3>{4} Assets</3>, davon <5>{6}</5> eigene Assets des Sponsors mit Verknüpfung zu einem börsennotierten Ticker, dazu <7>{8} bevorstehende Katalysatoren</7> bei <9>{10} Sponsoren</9>. CSV + JSON mit Scope-Manifest. Phase {11} und weitere Bereiche stehen auf der Roadmap.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "0de5067d4a9d1e53": {
+  "src": "The canonical asset the catalyst belongs to, and its display name.",
+  "t": "Das kanonische Asset, zu dem der Katalysator gehört, und sein Anzeigename.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "0e629b566e5490ff": {
   "src": "Listed as",
@@ -77,17 +149,47 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "0ec0b0e6caebfeed": {
+  "src": "No, not in {0}. Every {1} catalyst is a trial readout (event_type = {2}), dated from active Phase {3} protocols' estimated primary-completion dates on ClinicalTrials.gov. The schema defines PDUFA, ADCOMM, CRL and APPROVAL_DECISION, but {4} ships no rows of those types. FDA approval events for the resolved assets are in the separate regulatory_events table.",
+  "t": "Nein, nicht in {0}. Jeder Katalysator in {1} ist ein Studien-Readout (event_type = {2}), datiert nach den geschätzten Primary-Completion-Daten aktiver Phase-{3}-Protokolle auf ClinicalTrials.gov. Das Schema definiert PDUFA, ADCOMM, CRL und APPROVAL_DECISION, aber {4} enthält keine Zeilen dieser Typen. FDA-Zulassungsereignisse der aufgelösten Assets stehen in der separaten Tabelle regulatory_events.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0eebf8dc69174ccc": {
   "src": "Is the data clean to license and redistribute?",
   "t": "Dürfen die Daten bedenkenlos lizenziert und weitergegeben werden?",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "0efc2e6be4c23b9a": {
+  "src": "Overview",
+  "t": "Überblick",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "0f022f340090e79c": {
+  "src": "The sample is the {0} nearest-term ticker-linked catalysts, licensed CC BY-NC {1} for non-commercial use.",
+  "t": "Die Beispieldaten sind die {0} nächstgelegenen Katalysatoren mit Ticker-Verknüpfung, lizenziert unter CC BY-NC {1} für die nichtkommerzielle Nutzung.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0fb3d4d56e007151": {
   "src": "Date precision",
   "t": "Datumsgenauigkeit",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "119b2d1c1bdccc42": {
+  "src": "asset_name",
+  "t": "asset_name",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "1209d107fe21482b": {
+  "src": "asset_id",
+  "t": "asset_id",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "1287c76df02994ce": {
   "src": "CSA tracks {0} forward catalysts for {1} across {2} clinical-stage assets, spanning Phase {3}.",
@@ -101,11 +203,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "12db9d5927541338": {
+  "src": "Precision comes before recall. A wrong asset↔ticker link is the costly error, so ambiguous pairs are held for review instead of merged, and a sponsor that is private, academic or not listed in the US is left without a ticker rather than guessed. The result has fewer links than a fuzzy match would produce, and each one can be checked against its source.",
+  "t": "Präzision geht vor Vollständigkeit. Eine falsche Asset↔Ticker-Verknüpfung ist der kostspielige Fehler, daher werden mehrdeutige Paare zur Prüfung zurückgehalten statt zusammengeführt, und ein Sponsor, der privat, akademisch oder nicht in den USA börsennotiert ist, bleibt ohne Ticker, statt einen geratenen zu erhalten. Das Ergebnis hat weniger Verknüpfungen, als ein unscharfer Abgleich liefern würde, und jede lässt sich an ihrer Quelle prüfen.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "131111646a39dca4": {
   "src": "Trial (NCT)",
   "t": "Studie (NCT)",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "158ebc26716f3fc2": {
+  "src": "event_date",
+  "t": "event_date",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "1637a7ad826c81d0": {
   "src": "The honest version",
@@ -131,11 +245,53 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "180df2da3100fef4": {
+  "src": "Dataset overview",
+  "t": "Datensatz im Überblick",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "197d55884b4c8173": {
+  "src": "No, not in {0}. Every {1} catalyst is a trial readout ({2}), dated from active Phase {3} protocols' estimated primary-completion dates on ClinicalTrials.gov. The schema defines {4}, {5}, {6} and {7}, but {8} ships no rows of those types. FDA approval events for the resolved assets are in the separate {9} table.",
+  "t": "Nein, nicht in {0}. Jeder Katalysator in {1} ist ein Studien-Readout ({2}), datiert nach den geschätzten Primary-Completion-Daten aktiver Phase-{3}-Protokolle auf ClinicalTrials.gov. Das Schema definiert {4}, {5}, {6} und {7}, aber {8} enthält keine Zeilen dieser Typen. FDA-Zulassungsereignisse der aufgelösten Assets stehen in der separaten Tabelle {9}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "19bdb6e46311b190": {
+  "src": "The asset's role in the trial (experimental, active or placebo comparator, other), and whether it is the lead sponsor's own investigational asset.",
+  "t": "Die Rolle des Assets in der Studie (experimentell, aktiver oder Placebo-Vergleich, sonstige) und ob es das eigene Prüfpräparat des federführenden Sponsors ist.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "1a09b9c31da02de5": {
+  "src": "Direct link to the primary source for re-verification.",
+  "t": "Direkter Link zur Primärquelle für die erneute Prüfung.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "1c8fd4ee763adb3b": {
   "src": "{0} events",
   "t": "{0} Ereignisse",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "1cda9aa96266ef47": {
+  "src": "FDA linkage from openFDA: the approval status, and the NDA or BLA number for an approved asset. A clinical-stage asset has no FDA application by design.",
+  "t": "FDA-Verknüpfung aus openFDA: der Zulassungsstatus und bei einem zugelassenen Asset die NDA- oder BLA-Nummer. Ein Asset in klinischer Entwicklung hat naturgemäß keinen FDA-Antrag.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "1ed43bf3ec1c032f": {
+  "src": "The {0} nearest-term ticker-linked catalysts and the asset_master linkage rows behind them, as CSV, under CC BY-NC {1} (non-commercial use). It is on Kaggle with a starter notebook, on Hugging Face, and in the GitHub repository, so you can check the schema and the linkage quality before you buy.",
+  "t": "Die {0} nächstgelegenen Katalysatoren mit Ticker-Verknüpfung und die zugehörigen Verknüpfungszeilen aus asset_master, als CSV, unter CC BY-NC {1} (nichtkommerzielle Nutzung). Sie finden sie auf Kaggle mit einem Starter-Notebook, auf Hugging Face und im GitHub-Repository, damit Sie Schema und Verknüpfungsqualität vor dem Kauf prüfen können.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "1f6c0f5ad88be304": {
+  "src": "The {0} nearest-term ticker-linked catalysts and the {1} linkage rows behind them, as CSV, under CC BY-NC {2} (non-commercial use). It is on Kaggle with a starter notebook, on Hugging Face, and in the GitHub repository, so you can check the schema and the linkage quality before you buy.",
+  "t": "Die {0} nächstgelegenen Katalysatoren mit Ticker-Verknüpfung und die zugehörigen Verknüpfungszeilen aus {1}, als CSV, unter CC BY-NC {2} (nichtkommerzielle Nutzung). Sie finden sie auf Kaggle mit einem Starter-Notebook, auf Hugging Face und im GitHub-Repository, damit Sie Schema und Verknüpfungsqualität vor dem Kauf prüfen können.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "207237597e0f7534": {
   "src": "CSA stitches <0>ClinicalTrials.gov</0>, <1>openFDA</1>, <2>SEC EDGAR</2>, and FDA substance identity into one <3>asset ↔ sponsor ↔ ticker</3> graph — with a forward catalyst calendar. Anyone can pull one registry; the <4>join</4> and the <5>freshness</5> are the product.",
@@ -148,6 +304,12 @@
   "t": "<0>{1} Phase-{2}-Studien → {3} aufgelöste Assets</0> in Kardiometabolik, Onkologie &amp; Immunologie.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "212e42aaea345760": {
+  "src": "How often is the data updated, and which edition do I get?",
+  "t": "Wie oft werden die Daten aktualisiert, und welche Ausgabe erhalte ich?",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "21384f4788b07856": {
   "src": "<0>{1}</0> · Contact",
@@ -215,11 +377,23 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-07"
  },
+ "2b9e7263f88b5d8f": {
+  "src": "<0>No.</0> CSA is a dataset: information, not advice or a recommendation to buy, sell or hold any security. See the notice above and the license inside the archive.",
+  "t": "<0>Nein.</0> CSA ist ein Datensatz: Information, keine Beratung und keine Empfehlung, ein Wertpapier zu kaufen, zu verkaufen oder zu halten. Siehe den Hinweis oben und die Lizenz im Archiv.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2d7e5e5fc4761518": {
   "src": "{0} · Phase {1}",
   "t": "{0} · Phase {1}",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "2dcc6e60d821a946": {
+  "src": "Lead sponsor name as recorded on ClinicalTrials.gov.",
+  "t": "Name des federführenden Sponsors, wie auf ClinicalTrials.gov erfasst.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2eb56be3c2d93cda": {
   "src": "Sources",
@@ -237,17 +411,41 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "333d0dabb3adce65": {
+  "src": "Listed ticker and SEC CIK (blank for private, academic or non-US-listed sponsors), and how the sponsor resolved: by name, by alias, through an acquisition, or unresolved.",
+  "t": "Börsenticker und SEC-CIK (leer bei privaten, akademischen oder nicht in den USA notierten Sponsoren) und wie der Sponsor aufgelöst wurde: über den Namen, über einen Alias, über eine Übernahme oder nicht aufgelöst.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "34ac37f56e147bf6": {
   "src": "Back to home",
   "t": "Zurück zur Startseite",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "34d10003e11e7e22": {
+  "src": "UNII",
+  "t": "UNII",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "355ab408c1a941f8": {
+  "src": "Row counts and last update",
+  "t": "Zeilenzahlen und letzte Aktualisierung",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "3682f10d6f49f32d": {
   "src": "cross-molecule merges",
   "t": "molekülübergreifende Zusammenführungen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "3860bb27e17a17d0": {
+  "src": "catalyst_calendar: one row per forward catalyst",
+  "t": "catalyst_calendar: eine Zeile pro künftigem Katalysator",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "3935f865d74576b4": {
   "src": "This sponsor's catalysts are a slice of the free CSA sample. The full snapshot spans <0>{1} listed sponsors</0> and <2>{3} forward catalysts</2>.",
@@ -272,6 +470,12 @@
   "t": "({0}) Katalysatoren &amp; Pipeline",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "3d233e939bd413dc": {
+  "src": "Active, industry-sponsored, Phase {0} interventional trials in cardiometabolic, oncology and immunology: <1>{2} trials</1> resolved to <3>{4} assets</3>, <5>{6}</5> of them the sponsor's own asset linked to a listed ticker, plus <7>{8} forward catalysts</7>, <9>{10}</9> of them linked to <11>{12} listed sponsors</11>. Three tables ({13}, {14}, {15}) as CSV and JSON, with a scope manifest. Phase {16} and more therapeutic areas are planned, not shipped.",
+  "t": "Aktive, von der Industrie gesponserte interventionelle Phase-{0}-Studien in Kardiometabolik, Onkologie und Immunologie: <1>{2} Studien</1>, aufgelöst zu <3>{4} Assets</3>, davon <5>{6}</5> das eigene Asset des Sponsors mit Verknüpfung zu einem börsennotierten Ticker, dazu <7>{8} künftige Katalysatoren</7>, davon <9>{10}</9> verknüpft mit <11>{12} börsennotierten Sponsoren</11>. Drei Tabellen ({13}, {14}, {15}) als CSV und JSON, mit einem Scope-Manifest. Phase {16} und weitere Therapiegebiete sind geplant, aber noch nicht ausgeliefert.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "3da4f68b55cf5d03": {
   "src": "A handful of real upcoming catalysts from the dataset. The full snapshot carries <0>{1} forward events</0>, <2>{3}</2> of them linked to <4>{5} listed sponsors</4>, each with a confidence grade and a source URL to re-verify.",
@@ -319,6 +523,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "4221dedaf2c2ef84": {
+  "src": "No. CSA is a dataset: information, not advice or a recommendation to buy, sell or hold any security. See the notice above and the license inside the archive.",
+  "t": "Nein. CSA ist ein Datensatz: Information, keine Beratung und keine Empfehlung, ein Wertpapier zu kaufen, zu verkaufen oder zu halten. Siehe den Hinweis oben und die Lizenz im Archiv.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "424493a0babf7fd8": {
   "src": "Invoice / crypto payment",
   "t": "Rechnung / Kryptozahlung",
@@ -353,6 +563,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "46f6ffcb1e0ecb8b": {
+  "src": "Assets are keyed by their FDA-registered active-moiety UNII set, not fuzzy name matching, and a post-clustering guard means no asset spans two different active moieties, audited to {0} cross-molecule merges on the full run. Uncertain pairs are held for review rather than merged, and a sponsor that is private, academic or not US-listed gets no ticker rather than a guessed one. Precision is the guarantee that matters; a wrong link is the costly error.",
+  "t": "Assets werden über ihren bei der FDA registrierten UNII-Satz der aktiven Wirkstoffeinheit identifiziert, nicht über unscharfen Namensabgleich, und eine Prüfung nach dem Clustering stellt sicher, dass kein Asset zwei verschiedene aktive Wirkstoffeinheiten umfasst, geprüft mit {0} molekülübergreifenden Zusammenführungen im vollständigen Lauf. Unsichere Paare werden zur Prüfung zurückgehalten statt zusammengeführt, und ein Sponsor, der privat, akademisch oder nicht in den USA notiert ist, erhält keinen Ticker statt eines geratenen. Präzision ist die Garantie, auf die es ankommt; eine falsche Verknüpfung ist der kostspielige Fehler.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "481c3bc3915bfc64": {
   "src": "<0>{1} forward catalysts</0> with confidence grade + source URL per row.",
   "t": "<0>{1} bevorstehende Katalysatoren</0> mit Konfidenzstufe + Quell-URL pro Zeile.",
@@ -364,6 +580,12 @@
   "t": "Daten, keine Beratung",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "48e45e88efed8f78": {
+  "src": "The lead sponsor as filed on ClinicalTrials.gov, and the listed company it resolves to.",
+  "t": "Der federführende Sponsor, wie auf ClinicalTrials.gov eingetragen, und das börsennotierte Unternehmen, dem er zugeordnet wird.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4957beb5f795e6bb": {
   "src": "All sponsors",
@@ -383,6 +605,24 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "4a43abb9f9f127f5": {
+  "src": "Preferred display name of the drug asset.",
+  "t": "Bevorzugter Anzeigename des Arzneimittel-Assets.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "4a466bc72624b88d": {
+  "src": "Active, industry-sponsored, Phase {0} interventional trials in cardiometabolic, oncology and immunology: {1} trials resolved to {2} assets, {3} of them the sponsor's own asset linked to a listed ticker, plus {4} forward catalysts, {5} of them linked to {6} listed sponsors. Three tables (asset_master, catalyst_calendar, regulatory_events) as CSV and JSON, with a scope manifest. Phase {7} and more therapeutic areas are planned, not shipped.",
+  "t": "Aktive, von der Industrie gesponserte interventionelle Phase-{0}-Studien in Kardiometabolik, Onkologie und Immunologie: {1} Studien, aufgelöst zu {2} Assets, davon {3} das eigene Asset des Sponsors mit Verknüpfung zu einem börsennotierten Ticker, dazu {4} künftige Katalysatoren, davon {5} verknüpft mit {6} börsennotierten Sponsoren. Drei Tabellen (asset_master, catalyst_calendar, regulatory_events) als CSV und JSON, mit einem Scope-Manifest. Phase {7} und weitere Therapiegebiete sind geplant, aber noch nicht ausgeliefert.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "4ab75ef3f8f994e8": {
+  "src": "Cross-molecule merges (precision gate)",
+  "t": "Molekülübergreifende Zusammenführungen (Präzisionsprüfung)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "4b892fe0c040fa8a": {
   "src": "Directory",
   "t": "Verzeichnis",
@@ -394,6 +634,12 @@
   "t": "Zu den erfassten Indikationen gehören {0}, {1}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "4c065d08e31f413b": {
+  "src": "The snapshot is rebuilt every month and a purchase downloads the latest one. The current edition is <0>{1}</0>, refreshed on {2}. Each archive carries {3}, which records its edition date, scope and counts, and every build fails if the packaged files do not match that manifest.",
+  "t": "Der Snapshot wird jeden Monat neu erstellt, und jeder Kauf lädt den neuesten herunter. Die aktuelle Ausgabe ist <0>{1}</0>, aktualisiert am {2}. Jedes Archiv enthält {3} mit Datum, Umfang und Zählwerten der Ausgabe, und jeder Build schlägt fehl, wenn die gepackten Dateien nicht mit diesem Manifest übereinstimmen.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4cf1d96e56f530e7": {
   "src": "Sponsor → listed ticker",
@@ -407,6 +653,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "4ef3122d25098948": {
+  "src": "Resolved listed parent company of the sponsor.",
+  "t": "Aufgelöste börsennotierte Muttergesellschaft des Sponsors.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "4f25f8fad96a36e4": {
   "src": "CSA Clinical-Stage Asset Intelligence — Snapshot",
   "t": "CSA Clinical-Stage Asset Intelligence — Snapshot",
@@ -419,17 +671,41 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "4fdd4fd0d9c01675": {
+  "src": "CSA is not investment advice, not a real-time feed (it is a monthly snapshot), and not a complete map of drug development: {0} has no Phase {1} or Phase {2} trials and no therapeutic areas beyond the three above. Catalyst dates are sponsor estimates that routinely slip; they are graded and sourced, never presented as commitments.",
+  "t": "CSA ist keine Anlageberatung, kein Echtzeit-Feed (es ist ein monatlicher Snapshot) und keine vollständige Landkarte der Arzneimittelentwicklung: {0} enthält keine Studien der Phase {1} oder Phase {2} und keine Therapiegebiete außer den drei oben genannten. Katalysatordaten sind Schätzungen der Sponsoren, die sich regelmäßig verschieben; sie sind bewertet und mit Quelle versehen und werden nie als Zusagen dargestellt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "505797da157f7bf4": {
+  "src": "date_precision",
+  "t": "date_precision",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "50a5e758c35b0237": {
   "src": "Catalysts are scheduled data readouts: an active Phase {0} trial's estimated primary-completion date on <1>ClinicalTrials.gov</1>, credited only to the sponsor's own experimental-arm asset — comparators and standard-of-care backbones are left out. Every row carries its source and source URL.",
   "t": "Katalysatoren sind geplante Daten-Readouts: das geschätzte Primary-Completion-Datum einer aktiven Phase-{0}-Studie auf <1>ClinicalTrials.gov</1>, ausschließlich dem eigenen Asset des Sponsors im experimentellen Arm zugeordnet — Vergleichspräparate und Standardtherapien als Kombinationsbasis bleiben außen vor. Jede Zeile enthält ihre Quelle und die Quell-URL.",
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "513a3cf0d4688f1f": {
+  "src": "CSA (Clinical-Stage Asset Intelligence) links ClinicalTrials.gov, openFDA/Drugs@FDA, SEC EDGAR and FDA GSRS/UNII to the individual drug asset and the listed sponsor behind it, and compiles a forward catalyst calendar of Phase {0} trial readouts. {1} scope: active, industry-sponsored, Phase {2} interventional trials in cardiometabolic, oncology and immunology. Edition {3} resolves {4} trials to {5} assets ({6} tradeable core) and lists {7} forward catalysts, {8} of them linked to {9} listed sponsors, with {10} cross-molecule merges. Assets are keyed to their FDA-registered active-moiety UNII set, and every catalyst row carries a confidence grade, a date precision and a source URL. Every {11} catalyst is a trial readout; {12} has no PDUFA or other FDA-decision rows. Delivered as CSV and JSON with a scope manifest. Data, not investment advice.",
+  "t": "CSA (Clinical-Stage Asset Intelligence) verknüpft ClinicalTrials.gov, openFDA/Drugs@FDA, SEC EDGAR und FDA GSRS/UNII mit dem einzelnen Arzneimittel-Asset und dem börsennotierten Sponsor dahinter und stellt einen Kalender künftiger Katalysatoren aus Readouts von Phase-{0}-Studien zusammen. Umfang von {1}: aktive, von der Industrie gesponserte interventionelle Phase-{2}-Studien in Kardiometabolik, Onkologie und Immunologie. Die Ausgabe {3} löst {4} Studien zu {5} Assets ({6} handelbarer Kern) auf und führt {7} künftige Katalysatoren, davon {8} verknüpft mit {9} börsennotierten Sponsoren, bei {10} molekülübergreifenden Zusammenführungen. Assets werden über ihren bei der FDA registrierten UNII-Satz der aktiven Wirkstoffeinheit identifiziert, und jede Katalysatorzeile trägt einen Konfidenzgrad, eine Datumsgenauigkeit und eine Quell-URL. Jeder Katalysator in {11} ist ein Studien-Readout; {12} enthält keine PDUFA- oder anderen FDA-Entscheidungszeilen. Geliefert als CSV und JSON mit einem Scope-Manifest. Daten, keine Anlageberatung.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "514d61d50dff4d85": {
   "src": "Clinical trials, FDA, and SEC linked to the drug asset and the listed sponsor, with a forward catalyst calendar. Public-domain sources; data, not advice.",
   "t": "Klinische Studien, FDA und SEC, verknüpft mit Arzneimittel-Asset und börsennotiertem Sponsor, mit Katalysator-Kalender. Gemeinfreie Quellen; Daten, keine Beratung.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "516c7b0acc231617": {
+  "src": "cardiometabolic",
+  "t": "Kardiometabolik",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "51931b9be654ef52": {
   "src": "Catalyst directory — {0} clinical-stage catalysts | CSA",
@@ -448,6 +724,12 @@
   "t": "Ticker",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "57786fc8bacad317": {
+  "src": "Catalyst date (ISO {0}). An imprecise date is pinned to the end of the disclosed period; see {1}.",
+  "t": "Datum des Katalysators (ISO {0}). Ein ungenaues Datum wird auf das Ende des angegebenen Zeitraums gelegt; siehe {1}.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "57a1b6516acb16e8": {
   "src": "Confidence across its tracked catalysts breaks down as {0} {1}.",
@@ -489,6 +771,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "5ae623e75b529578": {
+  "src": "fda_application_number",
+  "t": "fda_application_number",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "5b31d064a7205303": {
   "src": "Condition(s)",
   "t": "Erkrankung(en)",
@@ -500,6 +788,12 @@
   "t": "— Sponsor",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "5b56d35014c4906d": {
+  "src": "Free sample: asset linkage rows",
+  "t": "Kostenlose Beispieldaten: Asset-Verknüpfungszeilen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "5b8d2481ae4f0b44": {
   "src": "Part of the DataEngineered catalog →",
@@ -525,6 +819,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "5c931a7fe10fd461": {
+  "src": "CSA (Clinical-Stage Asset Intelligence) is a dataset of drug assets in active Phase {0} trials and the listed companies that sponsor them. It starts from the trial registry on <1>ClinicalTrials.gov</1>, keys every drug to its FDA substance identity, resolves each trial's lead sponsor to a listed ticker, checks the asset against <2>openFDA / Drugs@FDA</2>, and adds a forward catalyst calendar: the date on which each trial's primary results are expected. You get joined tables that can be queried by asset, trial, sponsor or ticker, instead of four public registries to reconcile yourself.",
+  "t": "CSA (Clinical-Stage Asset Intelligence) ist ein Datensatz zu Arzneimittel-Assets in aktiven Phase-{0}-Studien und zu den börsennotierten Unternehmen, die sie sponsern. Er geht vom Studienregister auf <1>ClinicalTrials.gov</1> aus, ordnet jedes Arzneimittel seiner FDA-Substanzidentität zu, löst den federführenden Sponsor jeder Studie zu einem börsennotierten Ticker auf, gleicht das Asset mit <2>openFDA / Drugs@FDA</2> ab und ergänzt einen Kalender künftiger Katalysatoren: das Datum, zu dem die primären Ergebnisse jeder Studie erwartet werden. Sie erhalten verknüpfte Tabellen, die sich nach Asset, Studie, Sponsor oder Ticker abfragen lassen, statt vier öffentliche Register selbst abgleichen zu müssen.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "5cca05a55d04b041": {
   "src": "How do you guarantee the asset↔ticker link is right?",
   "t": "Wie stellen Sie sicher, dass die Asset↔Ticker-Verknüpfung stimmt?",
@@ -549,11 +849,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "5d83711cc99ffcb0": {
+  "src": "Edition <0>{1}</0> was refreshed on <2>{3}</2> and published on this site on {4}. The snapshot is rebuilt every month, and a purchase downloads the latest one. Every build recomputes the headline counts from the packaged files and fails if they differ from the archive's own {5}. The figures on this page are updated by hand after each edition, so for a few days after a refresh they can trail the latest snapshot. Past editions are listed in the <6>changelog on GitHub</6>.",
+  "t": "Die Ausgabe <0>{1}</0> wurde am <2>{3}</2> aktualisiert und am {4} auf dieser Website veröffentlicht. Der Snapshot wird jeden Monat neu erstellt, und jeder Kauf lädt den neuesten herunter. Jeder Build berechnet die zentralen Zählwerte aus den gepackten Dateien neu und schlägt fehl, wenn sie vom archiveigenen {5} abweichen. Die Zahlen auf dieser Seite werden nach jeder Ausgabe von Hand aktualisiert und können daher einige Tage nach einer Aktualisierung hinter dem neuesten Snapshot zurückliegen. Frühere Ausgaben sind im <6>Changelog auf GitHub</6> aufgeführt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "5e23b5c6fe510349": {
   "src": "{0} — Phase {1} catalyst ({2}) | CSA",
   "t": "{0} — Phase-{1}-Katalysator ({2}) | CSA",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "5e60148b0bacbe95": {
+  "src": "The ClinicalTrials.gov trial behind the catalyst and a direct link to the primary source, for re-verification.",
+  "t": "Die ClinicalTrials.gov-Studie hinter dem Katalysator und ein direkter Link zur Primärquelle für die erneute Prüfung.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "5f5cec3ecadefc2a": {
   "src": "{0} — catalysts | CSA",
@@ -578,6 +890,18 @@
   "t": "<0>Daten, keine Anlageberatung.</0> CSA ist eine Information, keine Empfehlung zum Kauf, Verkauf oder Halten eines Wertpapiers. Geschätzte Katalysator-Termine (z. B. Primary-Completion-Daten laut Protokoll) verschieben sich regelmäßig und sind nach Konfidenz eingestuft — prüfen Sie alles Wesentliche vor jeder Entscheidung anhand der Quell-URL in jeder Zeile.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "65ba00e95e60fb89": {
+  "src": "Column",
+  "t": "Spalte",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "66dbadad2b208c96": {
+  "src": "Canonical asset cluster, keyed by the FDA-registered active-moiety UNII set, and its preferred name.",
+  "t": "Kanonischer Asset-Cluster, identifiziert über den bei der FDA registrierten UNII-Satz der aktiven Wirkstoffeinheit, und sein bevorzugter Name.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "6a0728af21ef7fd1": {
   "src": "{0} is a clinical-stage drug asset sponsored by {1}, listed as {2}.",
@@ -609,11 +933,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "6c9d10ccab4ca50e": {
+  "src": "Catalyst category; {0} (scheduled trial data readout) for every {1} row.",
+  "t": "Katalysatorkategorie; {0} (geplanter Studien-Readout) für jede Zeile in {1}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "6ce7157c030349fd": {
+  "src": "Granularity of {0}: {1}, {2}, {3}, {4} or {5}.",
+  "t": "Granularität von {0}: {1}, {2}, {3}, {4} oder {5}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "6d353e2af94a1284": {
+  "src": "sponsor_raw",
+  "t": "sponsor_raw",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "6eb02539c5742a18": {
   "src": "catalysts",
   "t": "Katalysatoren",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "6eb43d46274df3a1": {
+  "src": "FDA application number (NDA or BLA) from openFDA, when the asset has one.",
+  "t": "FDA-Antragsnummer (NDA oder BLA) aus openFDA, sofern das Asset eine hat.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "709d1b44458fef29": {
   "src": "✓ Message sent",
@@ -632,6 +980,18 @@
   "t": "{0} → {1} (übernommen) · Vergleichspräparat ≠ Sponsor-Asset",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "74956a181f728ef6": {
+  "src": "The date or window as registered, such as a single day or a month.",
+  "t": "Das Datum oder der Zeitraum wie registriert, etwa ein einzelner Tag oder ein Monat.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "754f74ab61201783": {
+  "src": "What it is not",
+  "t": "Was es nicht ist",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "75c419c982cf5a3d": {
   "src": "A handful of real upcoming catalysts from the dataset. The full snapshot carries <0>{1} forward events</0> across <2>{3} listed sponsors</2>, each with a confidence grade and a source URL to re-verify.",
@@ -669,6 +1029,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7ccab15e823ae08a": {
+  "src": "The snapshot comes with a perpetual, worldwide, non-exclusive commercial license for one organization. You may use the data internally for any lawful purpose (research, analysis, ML training, investment research and diligence), build it into your own applications and services, commercial ones included, and publish derivative work such as screens, dashboards, models and aggregated statistics.",
+  "t": "Zum Snapshot gehört eine unbefristete, weltweite, nicht exklusive kommerzielle Lizenz für eine Organisation. Sie dürfen die Daten intern für jeden rechtmäßigen Zweck nutzen (Forschung, Analyse, ML-Training, Investment-Research und Due Diligence), sie in Ihre eigenen Anwendungen und Dienste einbauen, auch kommerzielle, und abgeleitete Arbeiten wie Screens, Dashboards, Modelle und aggregierte Statistiken veröffentlichen.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7e5204ba7f15f0a9": {
   "src": "Need an API or enterprise terms? <0>Use the form.</0>",
   "t": "Sie benötigen eine API oder Enterprise-Konditionen? <0>Nutzen Sie das Formular.</0>",
@@ -681,17 +1047,41 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7ffb2096bce74919": {
+  "src": "One row per FDA approval event matched to a resolved asset, from Drugs@FDA: application number (NDA or BLA), the FDA sponsor of record and its ticker, event type, status, date and review priority.",
+  "t": "Eine Zeile pro FDA-Zulassungsereignis, das einem aufgelösten Asset zugeordnet ist, aus Drugs@FDA: Antragsnummer (NDA oder BLA), der bei der FDA eingetragene Sponsor und sein Ticker, Ereignistyp, Status, Datum und Prüfpriorität.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "8027385809f6d729": {
   "src": "Lead sponsor",
   "t": "Hauptsponsor",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "80a00d66331a0cfe": {
+  "src": "event_window",
+  "t": "event_window",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "80ecf9ef79405dc6": {
   "src": "Sponsor directory ({0})",
   "t": "Sponsor-Verzeichnis ({0})",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "818dc89616658436": {
+  "src": "Date confidence grade ({0}, {1}, {2}). Phase {3} protocol estimates are graded {4}.",
+  "t": "Konfidenzgrad des Datums ({0}, {1}, {2}). Schätzungen aus Phase-{3}-Protokollen werden mit {4} bewertet.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "828d338a9b04221c": {
+  "src": "source",
+  "t": "source",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "82fa7d52c89df896": {
   "src": "Confidence",
@@ -704,6 +1094,18 @@
   "t": "Illustration des Kalenders bevorstehender Katalysatoren",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "842e43a6b00ff975": {
+  "src": "They're estimates, and labelled as such. Catalysts are protocol primary-completion dates that sponsors register on ClinicalTrials.gov, and those routinely slip, so each carries a confidence grade (Phase {0} protocol estimates are graded {1}) and a date_precision, and none is presented as a commitment. Every row links to its source_url so you can re-verify.",
+  "t": "Es sind Schätzungen, und sie sind als solche gekennzeichnet. Katalysatoren sind Primary-Completion-Daten laut Protokoll, die Sponsoren auf ClinicalTrials.gov registrieren, und diese verschieben sich regelmäßig, daher trägt jedes einen Konfidenzgrad (Schätzungen aus Phase-{0}-Protokollen werden mit {1} bewertet) und eine date_precision, und keines wird als Zusage dargestellt. Jede Zeile verlinkt auf ihre source_url, damit Sie erneut prüfen können.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "845bc023e80297c3": {
+  "src": "Every primary source is U.S. Government / public domain: ClinicalTrials.gov, openFDA, SEC EDGAR, GSRS/UNII. No license-encumbered source (DrugBank, ChEMBL, MedDRA) is included. The commercial license covers one organization: internal use, your own applications and derivative work such as dashboards and models are allowed; reselling or redistributing the dataset itself is not. The license ships inside the archive.",
+  "t": "Jede Primärquelle stammt von der US-Regierung oder ist gemeinfrei: ClinicalTrials.gov, openFDA, SEC EDGAR, GSRS/UNII. Keine lizenzbelastete Quelle (DrugBank, ChEMBL, MedDRA) ist enthalten. Die kommerzielle Lizenz gilt für eine Organisation: Interne Nutzung, Ihre eigenen Anwendungen und abgeleitete Arbeiten wie Dashboards und Modelle sind erlaubt, der Weiterverkauf oder die Weitergabe des Datensatzes selbst nicht. Die Lizenz liegt dem Archiv bei.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "84ec3e71d2c9d85a": {
   "src": "Sitemap",
@@ -727,11 +1129,23 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "87119043144636ac": {
+  "src": "Phase {0} Catalyst Calendar Dataset, Linked to Tickers | CSA",
+  "t": "Phase-{0}-Katalysatorkalender als Datensatz, nach Ticker | CSA",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "88306943fea7e76f": {
   "src": "Method",
   "t": "Methode",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "88402f883b898df6": {
+  "src": "Date confidence grade: high, {0} or low; Phase {1} protocol estimates are {2}.",
+  "t": "Konfidenzgrad des Datums: high, {0} oder low; Schätzungen aus Phase-{1}-Protokollen sind {2}.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "885a7dd6bc17be84": {
   "src": "Sponsor pipeline · {0}",
@@ -744,6 +1158,12 @@
   "t": "Datensatz erhalten",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "89227fb8eb56106d": {
+  "src": "Every primary source is U.S. Government / public domain: {0}, {1}, {2}, {3}. No license-encumbered source (DrugBank, ChEMBL, MedDRA) is included. The commercial license covers one organization: internal use, your own applications and derivative work such as dashboards and models are allowed; reselling or redistributing the dataset itself is not. The license ships inside the archive.",
+  "t": "Jede Primärquelle stammt von der US-Regierung oder ist gemeinfrei: {0}, {1}, {2}, {3}. Keine lizenzbelastete Quelle (DrugBank, ChEMBL, MedDRA) ist enthalten. Die kommerzielle Lizenz gilt für eine Organisation: Interne Nutzung, Ihre eigenen Anwendungen und abgeleitete Arbeiten wie Dashboards und Modelle sind erlaubt, der Weiterverkauf oder die Weitergabe des Datensatzes selbst nicht. Die Lizenz liegt dem Archiv bei.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "8addb891254ad8a1": {
   "src": "Message *",
@@ -768,6 +1188,12 @@
   "t": "API-Zugang, mehr Abdeckung, eine Enterprise-Lizenz oder eine Rechnung — erreichen Sie uns unter {0} oder über das Formular unten.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "8d9cb0634df749bf": {
+  "src": "The ClinicalTrials.gov trial, its phase and its recruitment status.",
+  "t": "Die ClinicalTrials.gov-Studie, ihre Phase und ihr Rekrutierungsstatus.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "8e072025366d8304": {
   "src": "Refund policy",
@@ -799,6 +1225,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "91a71978a21a84b4": {
+  "src": "Catalyst category: {0} (scheduled trial data readout) for every {1} row.",
+  "t": "Katalysatorkategorie: {0} (geplanter Studien-Readout) für jede Zeile in {1}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "94c8aa10824b2a66": {
   "src": "Catalyst calendar",
   "t": "Katalysator-Kalender",
@@ -810,6 +1242,30 @@
   "t": "Hochpräziser Datensatz, der ClinicalTrials.gov, openFDA und SEC EDGAR mit Arzneimittel-Asset und börsennotiertem Sponsor verknüpft, mit Katalysator-Kalender.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "9502f58393a4fc6d": {
+  "src": "nct_id",
+  "t": "nct_id",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "9790da918df6a130": {
+  "src": "<0>Data and ML teams:</0> a corpus built only from public-domain sources for ML or RAG work over clinical-stage pipelines and their listed sponsors.",
+  "t": "<0>Daten- und ML-Teams:</0> ein Korpus ausschließlich aus gemeinfreien Quellen für ML- oder RAG-Arbeiten über klinische Pipelines und ihre börsennotierten Sponsoren.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "97a190d115a71a7e": {
+  "src": "The trial's estimated primary completion date: the scheduled readout.",
+  "t": "Das geschätzte Primary-Completion-Datum der Studie: der geplante Readout.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "980bd28e5e2e21a9": {
+  "src": "Is CSA a PDUFA or FDA-decision calendar?",
+  "t": "Ist CSA ein PDUFA- oder FDA-Entscheidungskalender?",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "98ae4705006ca1d8": {
   "src": "More {0} catalysts",
@@ -828,6 +1284,12 @@
   "t": "{0} für {1}, erwartet {2}, Phase {3}, Sponsor {4}, {5}… Keine Anlageberatung.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "9a06574bbe4eaa89": {
+  "src": "Forward catalysts",
+  "t": "Künftige Katalysatoren",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "9c9882f88b772b14": {
   "src": "Source: {0}",
@@ -853,6 +1315,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "9ffc0674c9108b71": {
+  "src": "source_url",
+  "t": "source_url",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "a05112678222a52a": {
+  "src": "oncology",
+  "t": "Onkologie",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a0d9bbad5f932ea5": {
   "src": "Pricing",
   "t": "Preise",
@@ -865,17 +1339,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a3caee26be474151": {
+  "src": "<0>Event-driven screening:</0> upcoming Phase {1} trial readouts as structured, sourced rows you can filter by date, ticker, date precision or condition.",
+  "t": "<0>Ereignisgetriebenes Screening:</0> anstehende Readouts von Phase-{1}-Studien als strukturierte Zeilen mit Quelle, filterbar nach Datum, Ticker, Datumsgenauigkeit oder Erkrankung.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a41b99101f956613": {
   "src": "The catalyst calendar,{0}resolved to the <1>ticker</1>.",
   "t": "Der Katalysator-Kalender,{0}aufgelöst bis zum <1>Ticker</1>.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a4a6665e3ca468bd": {
+  "src": "Origin channel of the date; {0} is a protocol primary-completion estimate, the channel behind the {1} calendar.",
+  "t": "Ursprungskanal des Datums; {0} ist eine Primary-Completion-Schätzung laut Protokoll, der Kanal hinter dem Kalender von {1}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a5199a9db3a0e0cc": {
   "src": "Trial sponsors resolve to the current tradable owner — through acquisitions, to the primary US listing, not the OTC grey line. Comparator and background drugs are flagged, never misattributed.",
   "t": "Studiensponsoren werden dem aktuellen handelbaren Eigentümer zugeordnet — über Übernahmen hinweg, zur primären US-Börsennotierung, nicht zur OTC-Graumarktlinie. Vergleichs- und Hintergrundpräparate werden gekennzeichnet und nie falsch zugeordnet.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "a5268ff2e83557bd": {
+  "src": "<0>{1}</0> · What It Is",
+  "t": "<0>{1}</0> · Was es ist",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "a55a275aa676930d": {
   "src": "Terms",
@@ -913,6 +1405,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a76c5cd486f7779b": {
+  "src": "company_name",
+  "t": "company_name",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a77ac51763228679": {
   "src": "Clinical-stage assets",
   "t": "Assets in klinischer Entwicklung",
@@ -930,6 +1428,12 @@
   "t": "Als Nächstes: {0}, erwartet {1} (Genauigkeit {2}).",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "aa3c6135880e3ce9": {
+  "src": "catalyst calendar",
+  "t": "Katalysatorkalender",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "ad8919ace091b140": {
   "src": "Event",
@@ -973,11 +1477,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "b28a7fdc46a3f6c6": {
+  "src": "Tradeable-core assets (the sponsor's own asset, linked to its listed ticker)",
+  "t": "Handelbare Kern-Assets (das eigene Asset des Sponsors, verknüpft mit seinem börsennotierten Ticker)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b2d83a33d0162c8d": {
   "src": "{0} forward catalysts tracked for {1} across {2} assets in Phase {3}, Phase {4}, nearest {5} {6}. Not investment advice.",
   "t": "{0} bevorstehende Katalysatoren für {1} bei {2} Assets in Phase {3}, Phase {4}, als Nächstes {5} {6}. Keine Anlageberatung.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "b2dc4018678d0d5e": {
+  "src": "The medical conditions the trial targets.",
+  "t": "Die Erkrankungen, auf die die Studie abzielt.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b35b15e28c267da0": {
   "src": "Page not found — CSA",
@@ -985,15 +1501,45 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "b5230ecdf4e78f0d": {
+  "src": "Schema",
+  "t": "Schema",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b56ade7d5261d504": {
   "src": "CSA tracks {0} forward catalysts for {1} across {2} clinical-stage asset, spanning Phase {3}.",
   "t": "CSA erfasst {0} bevorstehende Katalysatoren für {1} bei {2} Asset in klinischer Entwicklung, in Phase {3}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "b584dca3ad11e615": {
+  "src": "<0>{1}</0> · Files &amp; Fields",
+  "t": "<0>{1}</0> · Dateien &amp; Felder",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b6701c3b211d51f8": {
   "src": "{0} covers active, industry-sponsored, Phase {1} interventional trials in cardiometabolic, oncology and immunology: {2} trials resolved to {3} assets, {4} of them the sponsor's own asset linked to a listed ticker, plus {5} forward catalysts, {6} of them linked to {7} listed sponsors. Delivered as CSV and JSON with a scope manifest.",
   "t": "{0} umfasst aktive, von der Industrie gesponserte interventionelle Phase-{1}-Studien in Kardiometabolik, Onkologie und Immunologie: {2} Studien, aufgelöst zu {3} Assets, davon {4} eigene Assets des Sponsors mit Verknüpfung zu einem börsennotierten Ticker, dazu {5} bevorstehende Katalysatoren, davon {6} mit Verknüpfung zu {7} börsennotierten Sponsoren. Geliefert als CSV und JSON mit Scope-Manifest."
+ },
+ "b75a3f88b3b4451e": {
+  "src": "What is in the free sample?",
+  "t": "Was enthalten die kostenlosen Beispieldaten?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "b7ddc1041b9fe149": {
+  "src": "Resolved drug assets",
+  "t": "Aufgelöste Arzneimittel-Assets",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "b8c3aeeac35ace9d": {
+  "src": "event_type",
+  "t": "event_type",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "bae7d5be70820ed5": {
   "src": "Status",
@@ -1031,11 +1577,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "bf19557f19c13dcf": {
+  "src": "<0>Biotech-focused funds and analysts:</0> a forward catalyst calendar keyed to tradeable tickers, ready to join to your own price, holdings or research data.",
+  "t": "<0>Biotech-orientierte Fonds und Analysten:</0> ein Kalender künftiger Katalysatoren, verknüpft mit handelbaren Tickern und bereit zur Verbindung mit Ihren eigenen Kurs-, Bestands- oder Research-Daten.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "bf34c556e92e2f25": {
   "src": "CSA<0>Clinical-Stage Asset Intelligence</0>",
   "t": "CSA<0>Clinical-Stage Asset Intelligence</0>",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "bf415f9efb60156e": {
+  "src": "Catalysts linked to the trial sponsor's own ticker",
+  "t": "Katalysatoren mit Verknüpfung zum eigenen Ticker des Studiensponsors",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c167f0d6250adc98": {
+  "src": "Every catalyst in {0} is a trial readout ({1}). The calendar is dated from active Phase {2} protocols' estimated primary-completion dates on ClinicalTrials.gov, credited only to the sponsor's own experimental-arm asset. The schema also defines regulatory event types ({3}, {4}, {5}, {6}), but {7} ships no rows of those types, so CSA is not a PDUFA or FDA-decision calendar. FDA approval events for the resolved assets ship in a separate table, {8}.",
+  "t": "Jeder Katalysator in {0} ist ein Studien-Readout ({1}). Der Kalender ist nach den geschätzten Primary-Completion-Daten aktiver Phase-{2}-Protokolle auf ClinicalTrials.gov datiert und wird nur dem eigenen Asset des Sponsors im experimentellen Arm zugeordnet. Das Schema definiert außerdem regulatorische Ereignistypen ({3}, {4}, {5}, {6}), aber {7} enthält keine Zeilen dieser Typen, daher ist CSA kein PDUFA- oder FDA-Entscheidungskalender. FDA-Zulassungsereignisse der aufgelösten Assets werden in einer eigenen Tabelle ausgeliefert, {8}.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "c29dcfd0140345ac": {
   "src": "Clinical-stage drug-asset and sponsor intelligence with a forward catalyst calendar, built on public-domain sources.",
@@ -1067,6 +1631,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "c50097e81eb7f17c": {
+  "src": "primary_completion",
+  "t": "primary_completion",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c59ef72de1f9d799": {
+  "src": "Phase {0} clinical trials",
+  "t": "klinische Studien der Phase {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c605fa14d66f968a": {
   "src": "The page you're looking for doesn't exist or may have moved.",
   "t": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
@@ -1078,6 +1654,18 @@
   "t": "Katalysator",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "c656e2344af0e9dd": {
+  "src": "Canonical asset cluster id, keyed by the active-moiety UNII set.",
+  "t": "Kennung des kanonischen Asset-Clusters, gebildet über den UNII-Satz der aktiven Wirkstoffeinheit.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c6bf94992695c457": {
+  "src": "immunology",
+  "t": "Immunologie",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "c77b77835df6f76c": {
   "src": "One page per tracked forward catalyst. Each record carries the trial phase, event type, expected date, date confidence, NCT id and the source it was derived from.",
@@ -1109,6 +1697,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "c9cf3f21dd7a09f3": {
+  "src": "Role of the asset in the trial, such as experimental or comparator.",
+  "t": "Rolle des Assets in der Studie, etwa experimentell oder Vergleichspräparat.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "cabb7597720e4ebd": {
   "src": "Subscribers get the <0>delta feed</0> too — {1} (a slipped date), {2}, {3}, {4} — the change report is the recurring product.",
   "t": "Abonnenten erhalten außerdem den <0>Delta-Feed</0> — {1} (ein verschobener Termin), {2}, {3}, {4} — der Änderungsbericht ist das wiederkehrende Produkt.",
@@ -1121,17 +1715,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "cbf3cef2d05eafee": {
+  "src": "Catalyst date (ISO YYYY-MM-DD); an imprecise date is pinned to the end of the disclosed period.",
+  "t": "Datum des Katalysators (ISO YYYY-MM-DD); ein ungenaues Datum wird auf das Ende des angegebenen Zeitraums gelegt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "cc5a9c1fcdf23ae5": {
   "src": "Assets are keyed by their FDA-registered active-moiety UNII set, not fuzzy name matching. A post-clustering guard makes it hold by construction: no resolved asset spans two different active moieties, audited to zero cross-molecule merges on the full run. Uncertain pairs are held for review rather than merged.",
   "t": "Assets werden über ihr bei der FDA registriertes UNII-Set der aktiven Wirkstoffeinheiten identifiziert, nicht über unscharfen Namensabgleich. Eine Prüfung nach dem Clustering stellt dies konstruktionsbedingt sicher: Kein aufgelöstes Asset umfasst zwei verschiedene aktive Wirkstoffeinheiten, geprüft mit null molekülübergreifenden Zusammenführungen im vollständigen Durchlauf. Unsichere Paare werden zur Prüfung zurückgehalten statt zusammengeführt.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "cc61d08a08beefa1": {
+  "src": "Edition {0}",
+  "t": "Ausgabe {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "cca67bfe55e374ce": {
   "src": "alex@examplecap.com",
   "t": "alex@examplecap.com",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "cd6b82967dcc7368": {
+  "src": "ClinicalTrials.gov identifier of the underlying trial.",
+  "t": "ClinicalTrials.gov-Kennung der zugrunde liegenden Studie.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "ce95608238dc1c69": {
   "src": "— Phase {0}",
@@ -1157,6 +1769,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "d12a1bc8cb8c7182": {
+  "src": "ClinicalTrials.gov",
+  "t": "ClinicalTrials.gov",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "d412c2577c7f5f0f": {
   "src": "Alex Chen, Example Capital",
   "t": "Alex Chen, Example Capital",
@@ -1169,11 +1787,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "d4fd0a232ee5c998": {
+  "src": "Measure",
+  "t": "Kennzahl",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "d7974715a65f7ed8": {
   "src": "One page per listed sponsor, with the forward catalysts tracked against it. Every asset-to-ticker linkage is verified against the trial record before it is published.",
   "t": "Eine Seite pro börsennotiertem Sponsor, mit den ihm zugeordneten bevorstehenden Katalysatoren. Jede Asset-Ticker-Verknüpfung wird vor der Veröffentlichung anhand des Studieneintrags überprüft.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "d852ce85ec7436b2": {
+  "src": "Origin channel of the catalyst date.",
+  "t": "Ursprungskanal des Katalysatordatums.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "d9da3ac512450325": {
+  "src": "The date or window as registered, for example a day or a month.",
+  "t": "Das Datum oder der Zeitraum wie registriert, zum Beispiel ein Tag oder ein Monat.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "da589664ba80ca61": {
   "src": "See the calendar",
@@ -1187,11 +1823,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "dc2a0f3535eedac1": {
+  "src": "Phase {0} trials resolved",
+  "t": "Aufgelöste Phase-{0}-Studien",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ddcfd188fad6a6f4": {
   "src": "{0} tracked catalysts",
   "t": "{0} erfasste Katalysatoren",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "de0e4465fcfe83ce": {
+  "src": "trial readouts",
+  "t": "Studien-Readouts",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "df74d13b11269a26": {
   "src": "Snapshot question / sample",
@@ -1221,17 +1869,53 @@
   "src": "This sponsor's catalysts are a slice of the free CSA sample. The full snapshot spans <0>{1} listed sponsors</0> and <2>{3} forward catalysts</2> (<4>{5}</4> ticker-linked).",
   "t": "Die Katalysatoren dieses Sponsors sind ein Ausschnitt der kostenlosen CSA-Beispieldaten. Der vollständige Snapshot umfasst <0>{1} börsennotierte Sponsoren</0> und <2>{3} bevorstehende Katalysatoren</2> (<4>{5}</4> mit Ticker-Verknüpfung)."
  },
+ "e1a43cef6e867d0c": {
+  "src": "Primary US-listed stock ticker of the asset's sponsor.",
+  "t": "Primärer US-Börsenticker des Sponsors des Assets.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "e28ea507ea1d2edd": {
   "src": "Catalyst directory ({0})",
   "t": "Katalysator-Verzeichnis ({0})",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "e384b05c22d77b44": {
+  "src": "<0>Product teams:</0> the license allows the data inside your own applications, commercial ones included, as long as the dataset itself is not what you resell.",
+  "t": "<0>Produktteams:</0> Die Lizenz erlaubt die Nutzung der Daten in Ihren eigenen Anwendungen, auch kommerziellen, solange nicht der Datensatz selbst das ist, was Sie weiterverkaufen.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "e5150560ca9a2149": {
   "src": "Every tracked catalyst and every listed sponsor has its own source-linked page.",
   "t": "Jeder erfasste Katalysator und jeder börsennotierte Sponsor hat eine eigene Seite mit Quellenlinks.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "e51d8a540eb29648": {
+  "src": "Assets are keyed by their FDA-registered <0>active-moiety UNII set</0>, not fuzzy name matching, and a post-clustering guard means <1>no asset spans two different active moieties</1>, audited to <2>{3} cross-molecule merges</2> on the full run. Uncertain pairs are held for review rather than merged, and a sponsor that is private, academic or not US-listed gets no ticker rather than a guessed one. Precision is the guarantee that matters; a wrong link is the costly error.",
+  "t": "Assets werden über ihren bei der FDA registrierten <0>UNII-Satz der aktiven Wirkstoffeinheit</0> identifiziert, nicht über unscharfen Namensabgleich, und eine Prüfung nach dem Clustering stellt sicher, dass <1>kein Asset zwei verschiedene aktive Wirkstoffeinheiten umfasst</1>, geprüft mit <2>{3} molekülübergreifenden Zusammenführungen</2> im vollständigen Lauf. Unsichere Paare werden zur Prüfung zurückgehalten statt zusammengeführt, und ein Sponsor, der privat, akademisch oder nicht in den USA notiert ist, erhält keinen Ticker statt eines geratenen. Präzision ist die Garantie, auf die es ankommt; eine falsche Verknüpfung ist der kostspielige Fehler.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "e64ae2703d45017b": {
+  "src": "Is the data clean to license, and what may I do with it?",
+  "t": "Sind die Daten lizenzrechtlich sauber, und was darf ich damit tun?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "e651a677f31b332e": {
+  "src": "stock tickers",
+  "t": "Börsenticker",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "e6bab67d66b2c053": {
+  "src": "Listed sponsors with a linked catalyst",
+  "t": "Börsennotierte Sponsoren mit verknüpftem Katalysator",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "e6e3fc719fe17f94": {
   "src": "Buy Now · Instant Download · <0>{1}</0> →",
@@ -1244,6 +1928,12 @@
   "t": "Phase {0}",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "e8b685271238adf1": {
+  "src": "Fields",
+  "t": "Felder",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "eb19fa3893f3fac2": {
   "src": "CSA — Clinical-Stage Asset Intelligence | Catalyst Calendar",
@@ -1299,6 +1989,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "f364a5cb08e6af70": {
+  "src": "They're estimates, and labelled as such. Catalysts are protocol primary-completion dates that sponsors register on ClinicalTrials.gov, and those <0>routinely slip</0>, so each carries a confidence grade (Phase {1} protocol estimates are graded {2}) and a {3}, and none is presented as a commitment. Every row links to its {4} so you can re-verify.",
+  "t": "Es sind Schätzungen, und sie sind als solche gekennzeichnet. Katalysatoren sind Primary-Completion-Daten laut Protokoll, die Sponsoren auf ClinicalTrials.gov registrieren, und diese <0>verschieben sich regelmäßig</0>, daher trägt jedes einen Konfidenzgrad (Schätzungen aus Phase-{1}-Protokollen werden mit {2} bewertet) und eine {3}, und keines wird als Zusage dargestellt. Jede Zeile verlinkt auf ihre {4}, damit Sie erneut prüfen können.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f42b8dcf2a15f3be": {
   "src": "listed sponsors",
   "t": "börsennotierte Sponsoren",
@@ -1317,6 +2013,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "f6064445ba75cda5": {
+  "src": "The {0} snapshot is deliberately narrow. It covers <1>active, industry-sponsored, Phase {2} interventional trials</1> in three therapeutic areas: cardiometabolic, oncology and immunology. Phase {3} trials and other areas are planned, not shipped. Within that scope the current edition resolves <4>{5} trials</4> to <6>{7} drug assets</6> and lists <8>{9} forward catalysts</8>, of which <10>{11}</10> belong to an asset whose trial sponsor is one of <12>{13} listed companies</12>.",
+  "t": "Der Snapshot {0} ist bewusst eng gefasst. Er umfasst <1>aktive, von der Industrie gesponserte interventionelle Phase-{2}-Studien</1> in drei Therapiegebieten: Kardiometabolik, Onkologie und Immunologie. Studien der Phase {3} und weitere Gebiete sind geplant, aber noch nicht ausgeliefert. Innerhalb dieses Umfangs löst die aktuelle Ausgabe <4>{5} Studien</4> zu <6>{7} Arzneimittel-Assets</6> auf und führt <8>{9} künftige Katalysatoren</8>, von denen <10>{11}</10> zu einem Asset gehören, dessen Studiensponsor eines von <12>{13} börsennotierten Unternehmen</12> ist.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f6371a4980dacd0f": {
   "src": "Phase",
   "t": "Phase",
@@ -1329,11 +2031,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "f7367be4df030add": {
+  "src": "You may not resell or redistribute the dataset, or a substantial part of it, as a standalone data product, share the download files outside your organization, or strip the provenance fields ({0}, {1}, {2} and the {3} edition record). Multi-entity, API and redistribution licenses are quoted on request through the form below. The full license text ships inside the archive.",
+  "t": "Sie dürfen den Datensatz oder einen wesentlichen Teil davon nicht als eigenständiges Datenprodukt weiterverkaufen oder weitergeben, die heruntergeladenen Dateien nicht außerhalb Ihrer Organisation teilen und die Herkunftsfelder nicht entfernen ({0}, {1}, {2} und den Ausgabe-Eintrag in {3}). Lizenzen für mehrere Gesellschaften, API-Lizenzen und Weitergabelizenzen werden auf Anfrage über das Formular unten angeboten. Der vollständige Lizenztext liegt dem Archiv bei.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f7b19e7ba2dbbded": {
   "src": "Active, industry-sponsored, Phase {0} clinical-stage assets across cardiometabolic, oncology and immunology, linked asset to trial to sponsor to listed ticker to FDA, with a forward catalyst calendar. CSV + JSON.",
   "t": "Aktive, von der Industrie gesponserte Assets in klinischer Entwicklung (Phase {0}) in Kardiometabolik, Onkologie und Immunologie, verknüpft von Asset über Studie und Sponsor bis zum börsennotierten Ticker und zur FDA, mit einem Kalender bevorstehender Katalysatoren. CSV + JSON.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "f8177a213fea3dae": {
+  "src": "arm_role",
+  "t": "arm_role",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "f82f2b319aef078d": {
+  "src": "Forward calendar of Phase {0} trial readouts, each linked to the drug asset and the listed sponsor's ticker. ClinicalTrials.gov, openFDA, SEC EDGAR. CSV + JSON.",
+  "t": "Anstehende Readouts von Phase-{0}-Studien, verknüpft mit Arzneimittel-Asset und Ticker des börsennotierten Sponsors. ClinicalTrials.gov, openFDA, SEC EDGAR.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "f840de1259fae210": {
   "src": "Forward Catalyst Calendar",
@@ -1358,5 +2078,35 @@
   "t": "Zu den erfassten Indikationen gehört {0}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "fb14ae016fe021ae": {
+  "src": "drug assets",
+  "t": "Arzneimittel-Assets",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "fb709d6e85f5a0a5": {
+  "src": "ticker",
+  "t": "ticker",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "fb744d658b0bc4a8": {
+  "src": "regulatory_events: FDA approval events",
+  "t": "regulatory_events: FDA-Zulassungsereignisse",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "fcacb6b1d90ae2e1": {
+  "src": "The snapshot is one ZIP archive. It holds three tables, each as CSV and as records-oriented JSON, plus {0} (the edition's declared scope, per-area counts and quality metrics), a README with the data dictionary and method, and your commercial license. The tables join on {1}, {2} and {3}. The main columns are listed below; the free sample uses a subset of them, with a single {4} name column in place of {5} and {6}.",
+  "t": "Der Snapshot ist ein einzelnes ZIP-Archiv. Es enthält drei Tabellen, jeweils als CSV und als datensatzorientiertes JSON, dazu {0} (der erklärte Umfang der Ausgabe, Zählwerte pro Gebiet und Qualitätskennzahlen), eine README mit Datenwörterbuch und Methode sowie Ihre kommerzielle Lizenz. Die Tabellen lassen sich über {1}, {2} und {3} verbinden. Unten sind die wichtigsten Spalten aufgeführt; die kostenlosen Beispieldaten verwenden einen Teil davon, mit einer einzigen Namensspalte {4} anstelle von {5} und {6}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "ff3849c5efc3fae4": {
+  "src": "asset_master: one row per asset and trial",
+  "t": "asset_master: eine Zeile pro Asset und Studie",
+  "by": "claude",
+  "at": "2026-11-28"
  }
 }

@@ -5,8 +5,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="2VE0Ll5xPaIkGjSTkvTenDhcKRLJGPFgVqekvGOIw-4" name="google-site-verification"/>
-<title>CSA — Clinical-Stage Asset Intelligence | Calendrier</title>
-<meta content="Jeu de données de haute précision reliant ClinicalTrials.gov, openFDA et SEC EDGAR à l’actif médicamenteux et au promoteur coté, avec un calendrier des catalyseurs." name="description"/>
+<title>Calendrier des catalyseurs de phase 3 par ticker | CSA</title>
+<meta content="Résultats d’essais de phase 3 à venir, liés à l’actif médicamenteux et au ticker du promoteur coté. ClinicalTrials.gov, openFDA, SEC EDGAR." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://csa.dataengineered.io/fr/" rel="canonical"/>
 <!-- i18n:alternates -->
@@ -24,6 +24,7 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="pt_BR">
 <script src="/i18n/i18n.js?v=5" defer></script>
+<script src="/i18n/attribution.js?v=1" defer></script>
 <!-- /i18n:alternates -->
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
@@ -108,46 +109,147 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "CSA — Clinical-Stage Asset Intelligence",
-  "description": "Une mise en relation précise de ClinicalTrials.gov, openFDA, SEC EDGAR et GSRS/UNII avec l’actif médicamenteux et le promoteur coté, avec un calendrier des catalyseurs à venir. Périmètre v1 : essais de phase 3 actifs et financés par l’industrie en cardiométabolisme, oncologie et immunologie. Chaque ligne comporte une URL source.",
+  "alternateName": "CSA Phase 3 catalyst calendar",
+  "description": "CSA (Clinical-Stage Asset Intelligence) relie ClinicalTrials.gov, openFDA/Drugs@FDA, SEC EDGAR et FDA GSRS/UNII à chaque actif médicamenteux et au promoteur coté qui le porte, et compile un calendrier des catalyseurs à venir composé de publications de résultats d’essais de phase 3. Périmètre de la v1 : essais interventionnels de phase 3 actifs, promus par l’industrie, en cardiométabolisme, oncologie et immunologie. L’édition 2026.11 résout 2 349 essais en 1 888 actifs (607 au cœur négociable) et recense 2 237 catalyseurs à venir, dont 988 liés à 128 promoteurs cotés, avec 0 fusions inter-molécules. Les actifs sont identifiés par leur ensemble UNII de fraction active enregistré auprès de la FDA, et chaque ligne du calendrier porte un niveau de confiance, une précision de date et une URL de source. Chaque catalyseur de la v1 est une publication de résultats d’essai ; la v1 ne contient aucune ligne PDUFA ni d’autre décision de la FDA. Livré en CSV et JSON avec un manifeste de périmètre. Des données, pas un conseil en investissement.",
   "url": "https://csa.dataengineered.io/fr/",
+  "version": "2026.11",
+  "dateModified": "2026-11-06",
   "creator": {
     "@type": "Organization",
-    "name": "DataEngineered"
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
   },
-  "license": "https://csa.dataengineered.io/#pricing",
+  "publisher": {
+    "@type": "Organization",
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
+  },
+  "license": "https://csa.dataengineered.io/#license",
   "isAccessibleForFree": false,
   "sameAs": [
     "https://www.kaggle.com/datasets/dataengineered/csa-clinical-stage-asset-intelligence-sample",
     "https://huggingface.co/datasets/Ichlibitiche/csa-clinical-stage-asset-intelligence-sample",
     "https://csa.dataengineered.io/"
   ],
+  "keywords": [
+    "calendrier des catalyseurs",
+    "essais cliniques de phase 3",
+    "publications de résultats d’essais",
+    "actifs médicamenteux",
+    "promoteurs cotés",
+    "tickers boursiers",
+    "ClinicalTrials.gov",
+    "openFDA",
+    "SEC EDGAR",
+    "UNII",
+    "oncologie",
+    "immunologie",
+    "cardiométabolisme"
+  ],
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "event_date",
+      "description": "Date du catalyseur (ISO YYYY-MM-DD) ; une date imprécise est fixée à la fin de la période annoncée."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ticker",
+      "description": "Ticker boursier principal aux États-Unis du promoteur de l’actif."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "asset_id",
+      "description": "Identifiant du groupe canonique de l’actif, fondé sur l’ensemble UNII de fraction active."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "asset_name",
+      "description": "Nom d’affichage préféré de l’actif médicamenteux."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "event_type",
+      "description": "Catégorie du catalyseur ; READOUT (publication programmée de résultats d’essai) pour chaque ligne de la v1."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "event_window",
+      "description": "La date ou la période telle qu’enregistrée, par exemple un jour ou un mois."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "date_precision",
+      "description": "Granularité de event_date : jour, mois, trimestre, semestre ou année."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "confidence",
+      "description": "Niveau de confiance de la date : high, medium ou low ; les estimations des protocoles de phase 3 sont medium."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "source",
+      "description": "Canal d’origine de la date du catalyseur."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "nct_id",
+      "description": "Identifiant ClinicalTrials.gov de l’essai sous-jacent."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "source_url",
+      "description": "Lien direct vers la source primaire, pour revérification."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "primary_completion",
+      "description": "Date estimée d’achèvement principal de l’essai."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "arm_role",
+      "description": "Rôle de l’actif dans l’essai, par exemple expérimental ou comparateur."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "sponsor_raw",
+      "description": "Nom du promoteur principal tel qu’enregistré sur ClinicalTrials.gov."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "company_name",
+      "description": "Société mère cotée à laquelle le promoteur est rattaché."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "fda_application_number",
+      "description": "Numéro de demande auprès de la FDA (NDA ou BLA) issu d’openFDA, lorsque l’actif en a un."
+    }
+  ],
   "distribution": [
     {
       "@type": "DataDownload",
+      "name": "Échantillon gratuit : calendrier des catalyseurs (150 catalyseurs)",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://www.kaggle.com/datasets/dataengineered/csa-clinical-stage-asset-intelligence-sample"
+      "contentUrl": "https://csa.dataengineered.io/samples/catalyst_calendar_sample.csv"
     },
     {
       "@type": "DataDownload",
-      "encodingFormat": "application/json",
-      "contentUrl": "https://huggingface.co/datasets/Ichlibitiche/csa-clinical-stage-asset-intelligence-sample"
+      "name": "Échantillon gratuit : lignes de liaison des actifs",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://csa.dataengineered.io/samples/asset_master_sample.csv"
     }
   ],
-  "variableMeasured": [
-    "canonical asset id (active-moiety UNII)",
-    "asset name",
-    "NCT id",
-    "phase",
-    "status",
-    "estimated primary completion",
-    "lead sponsor",
-    "listed ticker",
-    "FDA approval status",
-    "catalyst event type",
-    "catalyst date",
-    "confidence",
-    "source URL"
-  ],
+  "offers": {
+    "@type": "Offer",
+    "name": "Snapshot v1",
+    "price": "99.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://buy.stripe.com/5kQbJ2aNqgDA23p6Yo3840m?client_reference_id=csa_fr_home"
+  },
   "inLanguage": "fr"
 }
 </script>
@@ -161,23 +263,55 @@
       "name": "Que contient exactement le snapshot v1 ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "v1 couvre les essais interventionnels de phase 3 actifs et financés par l’industrie en cardiométabolisme, oncologie et immunologie : 2 349 essais résolus en 1 888 actifs, dont 607 actifs propres au promoteur liés à un ticker coté, plus 2 237 catalyseurs à venir, dont 988 liés à 128 promoteurs cotés. Livré en CSV et JSON avec un manifeste de périmètre."
+        "text": "Essais interventionnels de phase 3 actifs, promus par l’industrie, en cardiométabolisme, oncologie et immunologie : 2 349 essais résolus en 1 888 actifs, dont 607 sont l’actif propre du promoteur lié à un ticker coté, plus 2 237 catalyseurs à venir, dont 988 liés à 128 promoteurs cotés. Trois tables (asset_master, catalyst_calendar, regulatory_events) en CSV et JSON, avec un manifeste de périmètre. La phase 2 et d’autres aires thérapeutiques sont prévues, pas encore livrées."
       }
     },
     {
       "@type": "Question",
-      "name": "Comment la précision est-elle garantie ?",
+      "name": "Comment garantissez-vous que le lien actif↔ticker est correct ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Les actifs sont identifiés par leur ensemble d’UNII de fractions actives enregistré auprès de la FDA, et non par une correspondance approximative des noms. Un contrôle post-regroupement le garantit par construction : aucun actif résolu ne couvre deux fractions actives différentes, audité à zéro fusion inter-molécules sur l’exécution complète. Les paires incertaines sont mises de côté pour examen plutôt que fusionnées."
+        "text": "Les actifs sont identifiés par leur ensemble UNII de fraction active enregistré auprès de la FDA, et non par un rapprochement approximatif des noms, et un contrôle postérieur au regroupement garantit qu’aucun actif ne couvre deux fractions actives différentes, avec 0 fusions inter-molécules à l’audit de l’exécution complète. Les paires incertaines sont mises en attente de vérification au lieu d’être fusionnées, et un promoteur privé, académique ou non coté aux États-Unis ne reçoit aucun ticker plutôt qu’un ticker supposé. La précision est la garantie qui compte ; un lien erroné est l’erreur coûteuse."
       }
     },
     {
       "@type": "Question",
-      "name": "Les données peuvent-elles être licenciées et redistribuées sans restriction ?",
+      "name": "CSA est-il un calendrier PDUFA ou des décisions de la FDA ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Toutes les sources primaires proviennent du gouvernement américain ou du domaine public : ClinicalTrials.gov, openFDA/Drugs@FDA, SEC EDGAR et GSRS/UNII. Aucune source soumise à licence (DrugBank, ChEMBL, MedDRA) n’est incluse."
+        "text": "Non, pas dans la v1. Chaque catalyseur de la v1 est une publication de résultats d’essai (event_type = READOUT), datée d’après les dates estimées d’achèvement principal des protocoles actifs de phase 3 sur ClinicalTrials.gov. Le schéma définit PDUFA, ADCOMM, CRL et APPROVAL_DECISION, mais la v1 ne contient aucune ligne de ces types. Les événements d’approbation de la FDA des actifs résolus figurent dans la table distincte regulatory_events."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les dates des catalyseurs sont-elles fiables ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ce sont des estimations, présentées comme telles. Les catalyseurs sont les dates d’achèvement principal que les promoteurs enregistrent dans leurs protocoles sur ClinicalTrials.gov, et ces dates glissent régulièrement ; chacune porte donc un niveau de confiance (les estimations des protocoles de phase 3 sont notées medium) et un date_precision, et aucune n’est présentée comme un engagement. Chaque ligne renvoie à son source_url pour que vous puissiez revérifier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "À quelle fréquence les données sont-elles mises à jour, et quelle édition est-ce que je reçois ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le snapshot est reconstruit chaque mois et chaque achat télécharge le plus récent. L’édition actuelle est la 2026.11, actualisée le 2026-11-06. Chaque archive contient scope_manifest.json, qui consigne la date de l’édition, son périmètre et ses décomptes, et chaque build échoue si les fichiers empaquetés ne correspondent pas à ce manifeste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les données sont-elles saines du point de vue des licences, et que puis-je en faire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Toutes les sources primaires relèvent du gouvernement américain ou du domaine public : ClinicalTrials.gov, openFDA, SEC EDGAR, GSRS/UNII. Aucune source soumise à des restrictions de licence (DrugBank, ChEMBL, MedDRA) n’est incluse. La licence commerciale couvre une organisation : l’usage interne, vos propres applications et les travaux dérivés comme les tableaux de bord et les modèles sont autorisés ; la revente ou la redistribution du jeu de données lui-même ne l’est pas. La licence est fournie dans l’archive."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que contient l’échantillon gratuit ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les 150 catalyseurs les plus proches liés à un ticker et les lignes de liaison asset_master qui les sous-tendent, en CSV, sous licence CC BY-NC 4.0 (usage non commercial). Il est disponible sur Kaggle avec un notebook de démarrage, sur Hugging Face et dans le dépôt GitHub, pour que vous vérifiiez le schéma et la qualité des liaisons avant d’acheter."
       }
     },
     {
@@ -185,7 +319,7 @@
       "name": "S’agit-il d’un conseil en investissement ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. CSA est une information, ni un conseil en investissement ni une recommandation. Les dates estimées des catalyseurs, comme les dates d’achèvement principal prévues au protocole, glissent régulièrement et sont notées selon leur niveau de confiance. Vérifiez tout élément important à l’aide de l’URL source de chaque ligne."
+        "text": "Non. CSA est un jeu de données : de l’information, pas un conseil ni une recommandation d’acheter, de vendre ou de conserver un titre. Voir l’avertissement ci-dessus et la licence incluse dans l’archive."
       }
     }
   ],
@@ -316,6 +450,17 @@
     .pill.readout { color:var(--accent); }
     .pill.pdufa { color:var(--warn); }
     .conf { font-family:var(--font-mono); font-size:.68rem; color:var(--ink-3); }
+    .ftable td { white-space:normal; color:var(--ink-2); min-width:16rem; }
+    .ftable td:first-child { white-space:nowrap; min-width:0; color:var(--ink); }
+    .ftable code, .prose code { font-family:var(--font-mono); font-size:.85em; color:var(--ink-3); }
+    .ftable td:first-child code { color:var(--accent); }
+
+    /* prose sections */
+    .prose { max-width:900px; }
+    .prose p { color:var(--ink-2); font-size:.95rem; margin-bottom:16px; max-width:72ch; }
+    .prose p strong, .prose p b { color:var(--ink); }
+    .prose h3 { font-size:1.15rem; letter-spacing:-.01em; margin:34px 0 12px; }
+    .prose .flist { margin-bottom:8px; max-width:72ch; }
 
     /* pricing */
     .tiers { display:grid; grid-template-columns:1.1fr .9fr; gap:20px; }
@@ -344,7 +489,7 @@
     /* faq */
     .faq { display:flex; flex-direction:column; gap:16px; max-width:900px; }
     .qa { border:1px solid var(--line); border-left:3px solid var(--accent); background:var(--surface); border-radius:8px; padding:20px 22px; }
-    .qa h4 { font-size:1.02rem; font-weight:600; }
+    .qa h3 { font-size:1.02rem; font-weight:600; }
     .qa p { margin-top:8px; font-size:.9rem; color:var(--ink-2); }
     .qa code { font-family:var(--font-mono); font-size:.85em; color:var(--ink-3); }
 
@@ -379,7 +524,9 @@
 <span class="brand-tag">Clinical-Stage Asset Intelligence</span>
 </a>
 <nav>
+<a class="nav-link" href="#overview">Présentation</a>
 <a class="nav-link" href="#method">Méthode</a>
+<a class="nav-link" href="#fields">Champs</a>
 <a class="nav-link" href="#calendar">Calendrier</a>
 <a class="nav-link" href="#pricing">Tarifs</a>
 <a class="nav-link" href="#faq">FAQ</a>
@@ -499,10 +646,32 @@
 <p class="hero-fine" style="margin-top:14px;">Périmètre v1 : actifs · financés par l’industrie · phase 3 · cardiométabolisme, oncologie, immunologie — 2 349 essais → 1 888 actifs résolus.</p>
 </div>
 </section>
-<!-- 02 · Method / the moat -->
-<section class="sec-alt" id="method">
+<!-- 02 · What it is -->
+<section class="sec-alt" id="overview">
 <div class="container">
-<div class="plate"><span class="dot"></span><h2><span class="no">02</span> · Comment les liens sont établis</h2><span class="line"></span><span>L’avantage défendable</span></div>
+<div class="plate"><span class="dot"></span><h2><span class="no">02</span> · Ce que c’est</h2><span class="line"></span><span>Présentation du jeu de données</span></div>
+<div class="prose">
+<p>CSA (Clinical-Stage Asset Intelligence) est un jeu de données sur les actifs médicamenteux en essais actifs de phase 3 et sur les entreprises cotées qui en sont les promoteurs. Il part du registre des essais de <strong>ClinicalTrials.gov</strong>, identifie chaque médicament par son identité de substance auprès de la FDA, rattache le promoteur principal de chaque essai à un ticker coté, confronte l’actif à <strong>openFDA / Drugs@FDA</strong> et ajoute un calendrier des catalyseurs à venir : la date à laquelle les résultats principaux de chaque essai sont attendus. Vous obtenez des tables reliées, interrogeables par actif, essai, promoteur ou ticker, au lieu de quatre registres publics à réconcilier vous-même.</p>
+<p>Le snapshot v1 est volontairement restreint. Il couvre les <strong>essais interventionnels de phase 3 actifs, promus par l’industrie</strong>, dans trois aires thérapeutiques : cardiométabolisme, oncologie et immunologie. Les essais de phase 2 et d’autres aires sont prévus, pas encore livrés. Dans ce périmètre, l’édition actuelle résout <strong>2 349 essais</strong> en <strong>1 888 actifs médicamenteux</strong> et recense <strong>2 237 catalyseurs à venir</strong>, dont <strong>988</strong> concernent un actif dont le promoteur de l’essai est l’une des <strong>128 entreprises cotées</strong>.</p>
+<p>Chaque catalyseur de la v1 est une publication de résultats d’essai (<code>event_type = READOUT</code>). Le calendrier est daté d’après les dates estimées d’achèvement principal des protocoles actifs de phase 3 sur ClinicalTrials.gov, et attribué uniquement à l’actif du bras expérimental propre au promoteur. Le schéma définit aussi des types d’événements réglementaires (<code>PDUFA</code>, <code>ADCOMM</code>, <code>CRL</code>, <code>APPROVAL_DECISION</code>), mais la v1 ne contient aucune ligne de ces types ; CSA n’est donc pas un calendrier PDUFA ni des décisions de la FDA. Les événements d’approbation de la FDA des actifs résolus sont livrés dans une table distincte, <code>regulatory_events</code>.</p>
+<p>La précision passe avant l’exhaustivité. Un lien actif↔ticker erroné est l’erreur coûteuse ; les paires ambiguës sont donc mises en attente de vérification au lieu d’être fusionnées, et un promoteur privé, académique ou non coté aux États-Unis reste sans ticker plutôt que d’en recevoir un supposé. Le résultat compte moins de liens qu’un rapprochement approximatif n’en produirait, et chacun peut être vérifié auprès de sa source.</p>
+<h3>À qui il s’adresse</h3>
+<ul class="flist">
+<li><b>Fonds et analystes spécialisés en biotech :</b> un calendrier des catalyseurs à venir rattaché à des tickers négociables, prêt à être croisé avec vos propres données de cours, de portefeuille ou de recherche.</li>
+<li><b>Filtrage événementiel :</b> les prochaines publications de résultats d’essais de phase 3 sous forme de lignes structurées et sourcées, que vous pouvez filtrer par date, ticker, précision de la date ou pathologie.</li>
+<li><b>Veille concurrentielle et cartographie :</b> correspondances actif ↔ promoteur ↔ essai sur une aire thérapeutique, qui distinguent les médicaments comparateurs et de fond de l’actif propre du promoteur.</li>
+<li><b>Équipes data et ML :</b> un corpus construit uniquement à partir de sources du domaine public, pour des travaux de ML ou de RAG sur les portefeuilles cliniques et leurs promoteurs cotés.</li>
+<li><b>Équipes produit :</b> la licence autorise l’usage des données dans vos propres applications, y compris commerciales, tant que ce que vous revendez n’est pas le jeu de données lui-même.</li>
+</ul>
+<h3>Ce qu’il n’est pas</h3>
+<p>CSA n’est ni un conseil en investissement, ni un flux en temps réel (c’est un snapshot mensuel), ni une carte complète du développement des médicaments : la v1 ne contient aucun essai de phase 1 ou de phase 2, ni aucune aire thérapeutique hors des trois ci-dessus. Les dates des catalyseurs sont des estimations des promoteurs qui glissent régulièrement ; elles sont notées et sourcées, et jamais présentées comme des engagements.</p>
+</div>
+</div>
+</section>
+<!-- 03 · Method / the moat -->
+<section id="method">
+<div class="container">
+<div class="plate"><span class="dot"></span><h2><span class="no">03</span> · Comment les liens sont établis</h2><span class="line"></span><span>L’avantage défendable</span></div>
 <div class="cards">
 <div class="card">
 <div class="tag">Identité de l’actif</div>
@@ -525,10 +694,74 @@
 </div>
 </div>
 </section>
-<!-- 03 · Sample calendar -->
+<!-- 04 · Files and fields -->
+<section class="sec-alt" id="fields">
+<div class="container">
+<div class="plate"><span class="dot"></span><h2><span class="no">04</span> · Fichiers et champs</h2><span class="line"></span><span>Schéma</span></div>
+<div class="prose">
+<p>Le snapshot est une seule archive ZIP. Elle contient trois tables, chacune en CSV et en JSON orienté enregistrements, plus <code>scope_manifest.json</code> (le périmètre déclaré de l’édition, les décomptes par aire et les indicateurs de qualité), un README avec le dictionnaire de données et la méthode, et votre licence commerciale. Les tables se relient par <code>asset_id</code>, <code>nct_id</code> et <code>ticker</code>. Les colonnes principales sont listées ci-dessous ; l’échantillon gratuit en utilise une partie, avec une seule colonne de nom <code>asset</code> à la place de <code>asset_id</code> et <code>asset_name</code>.</p>
+<h3>catalyst_calendar : une ligne par catalyseur à venir</h3>
+</div>
+<div class="table-wrap">
+<table class="ftable">
+<thead><tr><th>Colonne</th><th>Contenu</th></tr></thead>
+<tbody>
+<tr><td><code>event_date</code></td><td>Date du catalyseur (ISO <code>YYYY-MM-DD</code>). Une date imprécise est fixée à la fin de la période annoncée ; voir <code>date_precision</code>.</td></tr>
+<tr><td><code>ticker</code></td><td>Ticker boursier principal aux États-Unis du promoteur de l’actif.</td></tr>
+<tr><td><code>asset_id</code>, <code>asset_name</code></td><td>L’actif canonique auquel appartient le catalyseur, et son nom d’affichage.</td></tr>
+<tr><td><code>event_type</code></td><td>Catégorie du catalyseur : <code>READOUT</code> (publication programmée de résultats d’essai) pour chaque ligne de la v1.</td></tr>
+<tr><td><code>event_window</code></td><td>La date ou la période telle qu’enregistrée, par exemple un jour précis ou un mois.</td></tr>
+<tr><td><code>date_precision</code></td><td>Granularité de <code>event_date</code> : <code>day</code>, <code>month</code>, <code>quarter</code>, <code>half</code> ou <code>year</code>.</td></tr>
+<tr><td><code>confidence</code></td><td>Niveau de confiance de la date (<code>high</code>, <code>medium</code>, <code>low</code>). Les estimations des protocoles de phase 3 sont notées <code>medium</code>.</td></tr>
+<tr><td><code>source</code></td><td>Canal d’origine de la date ; <code>clinicaltrials</code> est une estimation d’achèvement principal issue du protocole, le canal derrière le calendrier de la v1.</td></tr>
+<tr><td><code>nct_id</code>, <code>source_url</code></td><td>L’essai ClinicalTrials.gov à l’origine du catalyseur et un lien direct vers la source primaire, pour revérification.</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose"><h3>asset_master : une ligne par actif et par essai</h3></div>
+<div class="table-wrap">
+<table class="ftable">
+<thead><tr><th>Colonne</th><th>Contenu</th></tr></thead>
+<tbody>
+<tr><td><code>asset_id</code>, <code>asset_name</code></td><td>Groupe canonique de l’actif, identifié par l’ensemble UNII de fraction active enregistré auprès de la FDA, et son nom préféré.</td></tr>
+<tr><td><code>nct_id</code>, <code>phase</code>, <code>status</code></td><td>L’essai ClinicalTrials.gov, sa phase et son statut de recrutement.</td></tr>
+<tr><td><code>primary_completion</code></td><td>La date estimée d’achèvement principal de l’essai : la publication de résultats programmée.</td></tr>
+<tr><td><code>conditions</code></td><td>Les pathologies ciblées par l’essai.</td></tr>
+<tr><td><code>arm_role</code>, <code>sponsor_asset</code></td><td>Le rôle de l’actif dans l’essai (expérimental, comparateur actif ou placebo, autre), et s’il s’agit de l’actif expérimental propre au promoteur principal.</td></tr>
+<tr><td><code>sponsor_raw</code>, <code>company_name</code></td><td>Le promoteur principal tel que déclaré sur ClinicalTrials.gov, et l’entreprise cotée à laquelle il est rattaché.</td></tr>
+<tr><td><code>ticker</code>, <code>cik</code>, <code>match_type</code></td><td>Ticker coté et CIK de la SEC (vides pour les promoteurs privés, académiques ou non cotés aux États-Unis), et la manière dont le promoteur a été résolu : par le nom, par un alias, via une acquisition, ou non résolu.</td></tr>
+<tr><td><code>approval_status</code>, <code>fda_application_number</code></td><td>Liaison avec la FDA issue d’openFDA : le statut d’approbation et, pour un actif approuvé, le numéro de NDA ou de BLA. Un actif en phase clinique n’a, par définition, aucune demande auprès de la FDA.</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose">
+<h3>regulatory_events : événements d’approbation de la FDA</h3>
+<p>Une ligne par événement d’approbation de la FDA rattaché à un actif résolu, issue de Drugs@FDA : numéro de demande (NDA ou BLA), le promoteur enregistré auprès de la FDA et son ticker, type d’événement, statut, date et priorité d’examen.</p>
+<h3>Nombre de lignes et dernière mise à jour</h3>
+</div>
+<div class="table-wrap">
+<table class="ftable">
+<thead><tr><th>Indicateur</th><th>Édition 2026.11</th></tr></thead>
+<tbody>
+<tr><td>Essais de phase 3 résolus</td><td class="mono">2 349</td></tr>
+<tr><td>Actifs médicamenteux résolus</td><td class="mono">1 888</td></tr>
+<tr><td>Actifs cœurs négociables (l’actif propre du promoteur, lié à son ticker coté)</td><td class="mono">607</td></tr>
+<tr><td>Catalyseurs à venir</td><td class="mono">2 237</td></tr>
+<tr><td>Catalyseurs liés au ticker propre du promoteur de l’essai</td><td class="mono">988</td></tr>
+<tr><td>Promoteurs cotés ayant un catalyseur lié</td><td class="mono">128</td></tr>
+<tr><td>Fusions inter-molécules (contrôle de précision)</td><td class="mono">0</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose" style="margin-top:18px;">
+<p>L’édition <strong>2026.11</strong> a été actualisée le <strong>2026-11-06</strong> et publiée sur ce site le 2026-11-07. Le snapshot est reconstruit chaque mois et chaque achat télécharge le plus récent. Chaque build recalcule les décomptes principaux à partir des fichiers empaquetés et échoue s’ils diffèrent du <code>scope_manifest.json</code> propre à l’archive. Les chiffres de cette page sont mis à jour à la main après chaque édition ; pendant quelques jours après une actualisation, ils peuvent donc être en retard sur le snapshot le plus récent. Les éditions précédentes figurent dans le <a href="https://github.com/CSA-pub/CSA-public/blob/master/CHANGELOG.md" rel="noopener" style="color:var(--accent); text-decoration:underline;">journal des modifications sur GitHub</a>.</p>
+</div>
+</div>
+</section>
+<!-- 05 · Sample calendar -->
 <section id="calendar">
 <div class="container">
-<div class="plate"><span class="dot"></span><h2><span class="no">03</span> · Le calendrier (échantillon)</h2><span class="line"></span><span>Lignes réelles de v1</span></div>
+<div class="plate"><span class="dot"></span><h2><span class="no">05</span> · Le calendrier (échantillon)</h2><span class="line"></span><span>Lignes réelles de v1</span></div>
 <p style="color:var(--ink-2); max-width:60ch; margin-bottom:22px; font-size:.95rem;">Quelques catalyseurs à venir réels tirés du jeu de données. Le snapshot complet contient <strong>2 237 événements à venir</strong>, dont <strong>988</strong> liés à <strong>128 promoteurs cotés</strong>, chacun avec un niveau de confiance et une URL source pour revérifier.</p>
 <div class="table-wrap">
 <table>
@@ -548,8 +781,9 @@
 </table>
 </div>
 <p style="text-align:center; margin-top:24px; font-size:.92rem; color:var(--ink-2);">
-        Testez d’abord — explorez l’<b>échantillon gratuit de 150 catalyseurs</b> sur <a href="https://www.kaggle.com/datasets/dataengineered/csa-clinical-stage-asset-intelligence-sample" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Kaggle</a> ou <a href="https://huggingface.co/datasets/Ichlibitiche/csa-clinical-stage-asset-intelligence-sample" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Hugging Face</a>.
+        Testez d’abord — explorez l’<b>échantillon gratuit de 150 catalyseurs</b> sur <a href="https://www.kaggle.com/datasets/dataengineered/csa-clinical-stage-asset-intelligence-sample" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Kaggle</a> ou <a href="https://huggingface.co/datasets/Ichlibitiche/csa-clinical-stage-asset-intelligence-sample" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Hugging Face</a>, ou téléchargez directement les fichiers CSV : le <a href="/samples/catalyst_calendar_sample.csv" style="color:var(--accent); text-decoration:underline;">calendrier des catalyseurs</a> et les <a href="/samples/asset_master_sample.csv" style="color:var(--accent); text-decoration:underline;">lignes de liaison des actifs</a> qui le sous-tendent.
       </p>
+<p style="text-align:center; margin-top:10px; font-size:.88rem; color:var(--ink-3);">L’échantillon comprend les 150 catalyseurs les plus proches liés à un ticker, sous licence CC BY-NC 4.0 pour un usage non commercial.</p>
 <!-- BEGIN:hub-browse -->
 <p style="color:var(--ink-2); max-width:60ch; margin:26px 0 14px; font-size:.95rem;">Chaque catalyseur suivi et chaque promoteur coté dispose de sa propre page avec liens sources.</p>
 <div class="cta-group">
@@ -559,10 +793,10 @@
 <!-- END:hub-browse -->
 </div>
 </section>
-<!-- 04 · Pricing -->
+<!-- 06 · Pricing -->
 <section class="sec-alt" id="pricing">
 <div class="container">
-<div class="plate"><span class="dot"></span><h2><span class="no">04</span> · Accès</h2><span class="line"></span><span>Snapshot</span></div>
+<div class="plate"><span class="dot"></span><h2><span class="no">06</span> · Accès</h2><span class="line"></span><span>Snapshot</span></div>
 <div class="tiers" style="grid-template-columns:1fr; max-width:760px; margin:0 auto;">
 <div class="tier feature">
 <div class="tier-label">Niveau 1 · Snapshot en libre-service</div>
@@ -583,29 +817,37 @@
 </div>
 </div>
 <p style="text-align:center; margin-top:18px; color:var(--ink-2); font-size:.92rem;">Besoin d’une API ou de conditions Enterprise ? <a href="#contact" onclick="presetTopic('API / Enterprise')" style="color:var(--accent);">Utilisez le formulaire.</a></p>
+<div class="prose" id="license" style="max-width:760px; margin:34px auto 0;">
+<h3>Ce que permet la licence</h3>
+<p>Le snapshot est accompagné d’une licence commerciale perpétuelle, mondiale et non exclusive pour une organisation. Vous pouvez utiliser les données en interne à toute fin licite (recherche, analyse, entraînement de modèles de ML, recherche d’investissement et due diligence), les intégrer à vos propres applications et services, y compris commerciaux, et publier des travaux dérivés tels que des filtres, tableaux de bord, modèles et statistiques agrégées.</p>
+<p>Vous ne pouvez pas revendre ni redistribuer le jeu de données, ou une part substantielle de celui-ci, en tant que produit de données autonome, partager les fichiers téléchargés hors de votre organisation, ni supprimer les champs de provenance (<code>source_url</code>, <code>nct_id</code>, <code>fda_application_number</code> et l’enregistrement d’édition de <code>scope_manifest.json</code>). Les licences multi-entités, API et de redistribution font l’objet d’un devis sur demande via le formulaire ci-dessous. Le texte complet de la licence est fourni dans l’archive.</p>
+</div>
 <div class="advice" style="margin-top:28px;">
 <span class="mk">!</span>
 <p><b>Des données, pas un conseil en investissement.</b> CSA est une information, et non une recommandation d’acheter, de vendre ou de conserver un titre. Les dates estimées des catalyseurs (par ex. les dates d’achèvement principal prévues au protocole) glissent régulièrement et sont notées selon leur niveau de confiance — vérifiez tout élément important à l’aide de l’URL source de chaque ligne avant d’agir.</p>
 </div>
 </div>
 </section>
-<!-- 05 · FAQ -->
+<!-- 07 · FAQ -->
 <section id="faq">
 <div class="container">
-<div class="plate"><span class="dot"></span><h2><span class="no">05</span> · FAQ</h2><span class="line"></span><span>En toute franchise</span></div>
+<div class="plate"><span class="dot"></span><h2><span class="no">07</span> · FAQ</h2><span class="line"></span><span>En toute franchise</span></div>
 <div class="faq">
-<div class="qa"><h4>Que contient exactement le snapshot v1 ?</h4><p>Essais interventionnels de phase 3 actifs et financés par l’industrie en cardiométabolisme, oncologie et immunologie : <b>2 349 essais</b> résolus en <b>1 888 actifs</b>, dont <b>607</b> actifs propres au promoteur liés à un ticker coté, plus <b>2 237 catalyseurs à venir</b>, dont <b>988</b> liés à <b>128 promoteurs cotés</b>. CSV + JSON avec un manifeste de périmètre. La phase 2 et d’autres domaines figurent dans la feuille de route.</p></div>
-<div class="qa"><h4>Comment garantissez-vous que le lien actif↔ticker est correct ?</h4><p>Les actifs sont identifiés par leur <b>ensemble d’UNII de fractions actives</b> enregistré auprès de la FDA, et non par une correspondance approximative des noms, et un contrôle post-regroupement garantit qu’<b>aucun actif ne couvre deux fractions actives différentes</b> — audité à <b>0 fusions inter-molécules</b> sur l’exécution complète. Les paires incertaines sont mises de côté pour examen plutôt que fusionnées. La précision est la garantie qui compte ; un lien erroné est l’erreur coûteuse.</p></div>
-<div class="qa"><h4>Les données peuvent-elles être licenciées et redistribuées sans restriction ?</h4><p>Oui. Toutes les sources primaires proviennent du gouvernement américain / du domaine public : <code>ClinicalTrials.gov</code>, <code>openFDA</code>, <code>SEC EDGAR</code>, <code>GSRS/UNII</code>. Aucune source soumise à licence (DrugBank, ChEMBL, MedDRA) n’est incluse. Votre licence commerciale est fournie dans l’archive.</p></div>
-<div class="qa"><h4>Les dates des catalyseurs sont-elles fiables ?</h4><p>Ce sont des estimations, présentées comme telles. Les catalyseurs sont les dates d’achèvement principal que les promoteurs enregistrent dans leurs protocoles sur ClinicalTrials.gov, et ces dates <b>glissent régulièrement</b> — chacune porte donc un niveau de confiance (les estimations de protocole de phase 3 sont notées <code>medium</code>) et un <code>date_precision</code>, et aucune n’est présentée comme un engagement. Chaque ligne renvoie à sa <code>source_url</code> pour que vous puissiez revérifier.</p></div>
-<div class="qa"><h4>S’agit-il d’un conseil en investissement ?</h4><p><b>Non.</b> CSA est un jeu de données — une information, pas un conseil ni une recommandation. Voir l’avertissement ci-dessus et la licence incluse dans l’archive.</p></div>
+<div class="qa"><h3>Que contient exactement le snapshot v1 ?</h3><p>Essais interventionnels de phase 3 actifs, promus par l’industrie, en cardiométabolisme, oncologie et immunologie : <b>2 349 essais</b> résolus en <b>1 888 actifs</b>, dont <b>607</b> sont l’actif propre du promoteur lié à un ticker coté, plus <b>2 237 catalyseurs à venir</b>, dont <b>988</b> liés à <b>128 promoteurs cotés</b>. Trois tables (<code>asset_master</code>, <code>catalyst_calendar</code>, <code>regulatory_events</code>) en CSV et JSON, avec un manifeste de périmètre. La phase 2 et d’autres aires thérapeutiques sont prévues, pas encore livrées.</p></div>
+<div class="qa"><h3>Comment garantissez-vous que le lien actif↔ticker est correct ?</h3><p>Les actifs sont identifiés par leur <b>ensemble UNII de fraction active</b> enregistré auprès de la FDA, et non par un rapprochement approximatif des noms, et un contrôle postérieur au regroupement garantit qu’<b>aucun actif ne couvre deux fractions actives différentes</b>, avec <b>0 fusions inter-molécules</b> à l’audit de l’exécution complète. Les paires incertaines sont mises en attente de vérification au lieu d’être fusionnées, et un promoteur privé, académique ou non coté aux États-Unis ne reçoit aucun ticker plutôt qu’un ticker supposé. La précision est la garantie qui compte ; un lien erroné est l’erreur coûteuse.</p></div>
+<div class="qa"><h3>CSA est-il un calendrier PDUFA ou des décisions de la FDA ?</h3><p>Non, pas dans la v1. Chaque catalyseur de la v1 est une publication de résultats d’essai (<code>event_type = READOUT</code>), datée d’après les dates estimées d’achèvement principal des protocoles actifs de phase 3 sur ClinicalTrials.gov. Le schéma définit <code>PDUFA</code>, <code>ADCOMM</code>, <code>CRL</code> et <code>APPROVAL_DECISION</code>, mais la v1 ne contient aucune ligne de ces types. Les événements d’approbation de la FDA des actifs résolus figurent dans la table distincte <code>regulatory_events</code>.</p></div>
+<div class="qa"><h3>Les dates des catalyseurs sont-elles fiables ?</h3><p>Ce sont des estimations, présentées comme telles. Les catalyseurs sont les dates d’achèvement principal que les promoteurs enregistrent dans leurs protocoles sur ClinicalTrials.gov, et ces dates <b>glissent régulièrement</b> ; chacune porte donc un niveau de confiance (les estimations des protocoles de phase 3 sont notées <code>medium</code>) et un <code>date_precision</code>, et aucune n’est présentée comme un engagement. Chaque ligne renvoie à son <code>source_url</code> pour que vous puissiez revérifier.</p></div>
+<div class="qa"><h3>À quelle fréquence les données sont-elles mises à jour, et quelle édition est-ce que je reçois ?</h3><p>Le snapshot est reconstruit chaque mois et chaque achat télécharge le plus récent. L’édition actuelle est la <b>2026.11</b>, actualisée le 2026-11-06. Chaque archive contient <code>scope_manifest.json</code>, qui consigne la date de l’édition, son périmètre et ses décomptes, et chaque build échoue si les fichiers empaquetés ne correspondent pas à ce manifeste.</p></div>
+<div class="qa"><h3>Les données sont-elles saines du point de vue des licences, et que puis-je en faire ?</h3><p>Toutes les sources primaires relèvent du gouvernement américain ou du domaine public : <code>ClinicalTrials.gov</code>, <code>openFDA</code>, <code>SEC EDGAR</code>, <code>GSRS/UNII</code>. Aucune source soumise à des restrictions de licence (DrugBank, ChEMBL, MedDRA) n’est incluse. La licence commerciale couvre une organisation : l’usage interne, vos propres applications et les travaux dérivés comme les tableaux de bord et les modèles sont autorisés ; la revente ou la redistribution du jeu de données lui-même ne l’est pas. La licence est fournie dans l’archive.</p></div>
+<div class="qa"><h3>Que contient l’échantillon gratuit ?</h3><p>Les 150 catalyseurs les plus proches liés à un ticker et les lignes de liaison <code>asset_master</code> qui les sous-tendent, en CSV, sous licence CC BY-NC 4.0 (usage non commercial). Il est disponible sur Kaggle avec un notebook de démarrage, sur Hugging Face et dans le dépôt GitHub, pour que vous vérifiiez le schéma et la qualité des liaisons avant d’acheter.</p></div>
+<div class="qa"><h3>S’agit-il d’un conseil en investissement ?</h3><p><b>Non.</b> CSA est un jeu de données : de l’information, pas un conseil ni une recommandation d’acheter, de vendre ou de conserver un titre. Voir l’avertissement ci-dessus et la licence incluse dans l’archive.</p></div>
 </div>
 </div>
 </section>
-<!-- 06 · Contact -->
+<!-- 08 · Contact -->
 <section class="sec-alt" id="contact">
 <div class="container" style="max-width:760px;">
-<div class="plate" style="justify-content:center;"><span class="dot"></span><h2><span class="no">06</span> · Contact</h2><span class="line"></span></div>
+<div class="plate" style="justify-content:center;"><span class="dot"></span><h2><span class="no">08</span> · Contact</h2><span class="line"></span></div>
 <p style="text-align:center; color:var(--ink-2); font-size:.92rem;">Accès API, couverture étendue, licence Enterprise ou facture — contactez-nous à <span class="mono" style="color:var(--accent);" translate="no">csa@dataengineered.io</span> ou via le formulaire ci-dessous.</p>
 <form action="https://api.web3forms.com/submit" class="form" id="csaForm" method="POST" onsubmit="handleForm(event)" style="margin-top:26px;"><input name="lang" type="hidden" value="fr"/>
 <input name="access_key" type="hidden" value="bf34ff48-fcc6-4823-b386-9ae3d0712797"/>
@@ -633,7 +875,7 @@
 <footer>
 <div class="foot">
 <div><strong>CSA</strong> — Clinical-Stage Asset Intelligence · © 2026 DataEngineered</div>
-<div><a href="#method">Méthode</a> · <a href="#calendar">Calendrier</a> · <a href="#pricing">Tarifs</a> · <a href="#faq">FAQ</a> · <a href="https://github.com/CSA-pub/CSA-public" rel="noopener">GitHub</a> · <a href="/sitemap.xml">Plan du site</a></div>
+<div><a href="#overview">Présentation</a> · <a href="#method">Méthode</a> · <a href="#fields">Champs</a> · <a href="#calendar">Calendrier</a> · <a href="#pricing">Tarifs</a> · <a href="#faq">FAQ</a> · <a href="https://github.com/CSA-pub/CSA-public" rel="noopener">GitHub</a> · <a href="/sitemap.xml">Plan du site</a></div>
 </div>
 <div class="foot-strip">Des données, pas un conseil en investissement. Entièrement construit sur des sources du domaine public (ClinicalTrials.gov, openFDA, SEC EDGAR, GSRS/UNII). Les chiffres correspondent à l’édition v1 2026.11.</div>
 <div class="catalog-line" style="text-align:center; margin-top:14px; font-size:0.85rem; opacity:0.85;"><a href="https://dataengineered.io/">Fait partie du catalogue DataEngineered →</a> · <a href="https://dataengineered.io/about">À propos</a> · <a href="https://dataengineered.io/terms">Conditions</a> · <a href="https://dataengineered.io/privacy">Confidentialité</a> · <a href="https://dataengineered.io/refund-policy">Politique de remboursement</a></div>

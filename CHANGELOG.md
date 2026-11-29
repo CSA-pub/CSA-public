@@ -7,6 +7,15 @@ All notable changes to the CSA (Clinical-Stage Asset Intelligence) snapshots.
 > fails the build if they differ from the snapshot's own `scope_manifest.json`. The
 > figures on the website are updated by hand after each edition.
 
+## Site update — 2026-11-28
+
+- **Homepage rewritten as a product page.** New sections: "What It Is" (what CSA is, the v1 scope, the fact that every v1 catalyst is a `READOUT` and CSA is not a PDUFA or FDA-decision calendar, the precision-over-recall rule, who it is for and what it is not), "Files & Fields" (the ZIP contents, field tables for `catalyst_calendar` and `asset_master` taken from `DATA_DICTIONARY.md` and the archive's README, a `regulatory_events` summary, a row-count table and the edition's refresh date 2026-11-06), a direct link to the two sample CSVs, and "What the license allows" (from the commercial license). The FAQ has 8 questions (new: PDUFA calendar, update frequency, license use, free sample) and its `FAQPage` JSON-LD now mirrors the visible text exactly. Sections renumbered 01 to 08; the nav and footer link Overview and Fields. Price, Stripe link, counts and sample table unchanged. Main-content words 818 → 2,228.
+- **Title and description.** Title "Phase 3 Catalyst Calendar Dataset, Linked to Tickers | CSA" (58 characters, was 59); meta description 158 characters (was 145).
+- **Heading levels.** The FAQ questions were `h4` directly under the section `h2`; they are `h3` now, so no page level is skipped.
+- **Dataset JSON-LD.** Adds `version`, `dateModified` (2026-11-06), `publisher`/`creator` = DataEngineered with its URL, `keywords`, `variableMeasured` as named fields with descriptions, the two sample CSVs as `distribution`, an `offers` block ($99, Stripe link) and a `license` that points at the new license section.
+- **Translations.** 125 new segments translated into es, de, fr and pt-br; the four translated homepages are fully translated and stay indexable. `i18n_common.py check`: 0 errors.
+- The edition's row-count table, the refresh date and the FAQ edition line are new spots to update by hand after each edition, together with the counts listed in csa-poc `RELEASING.md`.
+
 ## Site update — 2026-11-08
 
 - **What the count-claim gate checks, stated correctly.** This file's header and `DATA_DICTIONARY.md` said the gate checks the corpus counts against the website, so the advertised numbers "can never silently diverge". It does not: the gate holds each archive to its own `scope_manifest.json`, and the website's figures are updated by hand after each edition (after the 2026.11 refresh on 2026-11-06 the site showed 2026.10 figures until 2026-11-08). Both texts now say so. Documentation only; no page or data change.

@@ -5,8 +5,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="2VE0Ll5xPaIkGjSTkvTenDhcKRLJGPFgVqekvGOIw-4" name="google-site-verification"/>
-<title>CSA — Clinical-Stage Asset Intelligence | Calendário</title>
-<meta content="Conjunto de dados de alta precisão que vincula ClinicalTrials.gov, openFDA e SEC EDGAR ao ativo farmacológico e ao patrocinador listado, com calendário de catalisadores." name="description"/>
+<title>Calendário de catalisadores de fase 3 por ticker | CSA</title>
+<meta content="Resultados futuros de estudos de fase 3, vinculados ao ativo farmacológico e ao ticker do patrocinador listado. ClinicalTrials.gov, openFDA, SEC EDGAR." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://csa.dataengineered.io/pt-br/" rel="canonical"/>
 <!-- i18n:alternates -->
@@ -24,6 +24,7 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="fr_FR">
 <script src="/i18n/i18n.js?v=5" defer></script>
+<script src="/i18n/attribution.js?v=1" defer></script>
 <!-- /i18n:alternates -->
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
@@ -108,46 +109,147 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "CSA — Clinical-Stage Asset Intelligence",
-  "description": "Uma vinculação de precisão de ClinicalTrials.gov, openFDA, SEC EDGAR e GSRS/UNII ao ativo farmacológico e ao patrocinador listado, com um calendário de catalisadores futuros. Escopo v1: estudos de fase 3, ativos e patrocinados pela indústria, em cardiometabolismo, oncologia e imunologia. Cada linha traz a URL da fonte.",
+  "alternateName": "CSA Phase 3 catalyst calendar",
+  "description": "CSA (Clinical-Stage Asset Intelligence) vincula ClinicalTrials.gov, openFDA/Drugs@FDA, SEC EDGAR e FDA GSRS/UNII a cada ativo farmacológico e ao patrocinador listado por trás dele, e compila um calendário de catalisadores futuros com divulgações de resultados de estudos de fase 3. Escopo da v1: estudos intervencionais de fase 3, ativos e patrocinados pela indústria, em cardiometabolismo, oncologia e imunologia. A edição 2026.11 resolve 2.349 estudos em 1.888 ativos (607 do núcleo negociável) e lista 2.237 catalisadores futuros, 988 deles vinculados a 128 patrocinadores listados, com 0 fusões entre moléculas. Os ativos são identificados pelo conjunto UNII de fração ativa registrado na FDA, e cada linha do calendário traz um nível de confiança, uma precisão de data e uma URL da fonte. Todo catalisador da v1 é uma divulgação de resultados de estudo; a v1 não tem linhas de PDUFA nem de outras decisões da FDA. Entregue em CSV e JSON com um manifesto de escopo. Dados, não recomendação de investimento.",
   "url": "https://csa.dataengineered.io/pt-br/",
+  "version": "2026.11",
+  "dateModified": "2026-11-06",
   "creator": {
     "@type": "Organization",
-    "name": "DataEngineered"
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
   },
-  "license": "https://csa.dataengineered.io/#pricing",
+  "publisher": {
+    "@type": "Organization",
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
+  },
+  "license": "https://csa.dataengineered.io/#license",
   "isAccessibleForFree": false,
   "sameAs": [
     "https://www.kaggle.com/datasets/dataengineered/csa-clinical-stage-asset-intelligence-sample",
     "https://huggingface.co/datasets/Ichlibitiche/csa-clinical-stage-asset-intelligence-sample",
     "https://csa.dataengineered.io/"
   ],
+  "keywords": [
+    "calendário de catalisadores",
+    "estudos clínicos de fase 3",
+    "divulgação de resultados de estudos",
+    "ativos farmacológicos",
+    "patrocinadores listados",
+    "tickers de ações",
+    "ClinicalTrials.gov",
+    "openFDA",
+    "SEC EDGAR",
+    "UNII",
+    "oncologia",
+    "imunologia",
+    "cardiometabolismo"
+  ],
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "event_date",
+      "description": "Data do catalisador (ISO YYYY-MM-DD); uma data imprecisa é fixada no fim do período divulgado."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ticker",
+      "description": "Ticker principal listado nos EUA do patrocinador do ativo."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "asset_id",
+      "description": "Identificador do grupo canônico do ativo, baseado no conjunto UNII de fração ativa."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "asset_name",
+      "description": "Nome de exibição preferido do ativo farmacológico."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "event_type",
+      "description": "Categoria do catalisador; READOUT (divulgação programada de resultados de estudo) em todas as linhas da v1."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "event_window",
+      "description": "A data ou o período conforme registrado, por exemplo um dia ou um mês."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "date_precision",
+      "description": "Granularidade de event_date: dia, mês, trimestre, semestre ou ano."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "confidence",
+      "description": "Nível de confiança da data: high, medium ou low; estimativas de protocolos de fase 3 são medium."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "source",
+      "description": "Canal de origem da data do catalisador."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "nct_id",
+      "description": "Identificador do ClinicalTrials.gov do estudo subjacente."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "source_url",
+      "description": "Link direto para a fonte primária, para nova verificação."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "primary_completion",
+      "description": "Data estimada de conclusão primária do estudo."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "arm_role",
+      "description": "Papel do ativo no estudo, como experimental ou comparador."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "sponsor_raw",
+      "description": "Nome do patrocinador principal conforme registrado no ClinicalTrials.gov."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "company_name",
+      "description": "Empresa controladora listada à qual o patrocinador é resolvido."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "fda_application_number",
+      "description": "Número do pedido na FDA (NDA ou BLA) do openFDA, quando o ativo tem um."
+    }
+  ],
   "distribution": [
     {
       "@type": "DataDownload",
+      "name": "Amostra gratuita: calendário de catalisadores (150 catalisadores)",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://www.kaggle.com/datasets/dataengineered/csa-clinical-stage-asset-intelligence-sample"
+      "contentUrl": "https://csa.dataengineered.io/samples/catalyst_calendar_sample.csv"
     },
     {
       "@type": "DataDownload",
-      "encodingFormat": "application/json",
-      "contentUrl": "https://huggingface.co/datasets/Ichlibitiche/csa-clinical-stage-asset-intelligence-sample"
+      "name": "Amostra gratuita: linhas de vinculação de ativos",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://csa.dataengineered.io/samples/asset_master_sample.csv"
     }
   ],
-  "variableMeasured": [
-    "canonical asset id (active-moiety UNII)",
-    "asset name",
-    "NCT id",
-    "phase",
-    "status",
-    "estimated primary completion",
-    "lead sponsor",
-    "listed ticker",
-    "FDA approval status",
-    "catalyst event type",
-    "catalyst date",
-    "confidence",
-    "source URL"
-  ],
+  "offers": {
+    "@type": "Offer",
+    "name": "Snapshot v1",
+    "price": "99.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://buy.stripe.com/5kQbJ2aNqgDA23p6Yo3840m?client_reference_id=csa_pt-br_home"
+  },
   "inLanguage": "pt-BR"
 }
 </script>
@@ -161,23 +263,55 @@
       "name": "O que exatamente está incluído no snapshot v1?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O v1 abrange estudos intervencionais de fase 3, ativos e patrocinados pela indústria, em cardiometabolismo, oncologia e imunologia: 2.349 estudos resolvidos em 1.888 ativos, 607 deles ativos próprios do patrocinador vinculados a um ticker listado, além de 2.237 catalisadores futuros, 988 deles vinculados a 128 patrocinadores listados. Entregue em CSV e JSON com um manifesto de escopo."
+        "text": "Estudos intervencionais de fase 3, ativos e patrocinados pela indústria, em cardiometabolismo, oncologia e imunologia: 2.349 estudos resolvidos em 1.888 ativos, 607 deles o ativo próprio do patrocinador vinculado a um ticker listado, além de 2.237 catalisadores futuros, 988 deles vinculados a 128 patrocinadores listados. Três tabelas (asset_master, catalyst_calendar, regulatory_events) em CSV e JSON, com um manifesto de escopo. A fase 2 e mais áreas terapêuticas estão planejadas, ainda não entregues."
       }
     },
     {
       "@type": "Question",
-      "name": "Como a precisão é garantida?",
+      "name": "Como vocês garantem que o vínculo ativo↔ticker está correto?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Os ativos são identificados pelo seu conjunto UNII de frações ativas registrado na FDA, não por correspondência aproximada de nomes. Uma verificação pós-agrupamento garante isso por construção: nenhum ativo resolvido abrange duas frações ativas diferentes, auditado com zero fusões entre moléculas na execução completa. Pares incertos ficam retidos para revisão em vez de serem fundidos."
+        "text": "Os ativos são identificados pelo conjunto UNII de fração ativa registrado na FDA, não por correspondência aproximada de nomes, e uma salvaguarda após o agrupamento garante que nenhum ativo abranja duas frações ativas diferentes, com 0 fusões entre moléculas na auditoria da execução completa. Pares incertos ficam retidos para revisão em vez de serem fundidos, e um patrocinador privado, acadêmico ou não listado nos EUA não recebe ticker em vez de um suposto. A precisão é a garantia que importa; um vínculo errado é o erro caro."
       }
     },
     {
       "@type": "Question",
-      "name": "Os dados estão livres de restrições para licenciar e redistribuir?",
+      "name": "O CSA é um calendário de PDUFA ou de decisões da FDA?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. Todas as fontes primárias são do governo dos EUA ou de domínio público: ClinicalTrials.gov, openFDA/Drugs@FDA, SEC EDGAR e GSRS/UNII. Nenhuma fonte com restrições de licença (DrugBank, ChEMBL, MedDRA) está incluída."
+        "text": "Não, não na v1. Todo catalisador da v1 é uma divulgação de resultados de estudo (event_type = READOUT), datada a partir das datas estimadas de conclusão primária de protocolos ativos de fase 3 no ClinicalTrials.gov. O esquema define PDUFA, ADCOMM, CRL e APPROVAL_DECISION, mas a v1 não traz linhas desses tipos. Os eventos de aprovação da FDA dos ativos resolvidos estão na tabela separada regulatory_events."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "As datas dos catalisadores são confiáveis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "São estimativas, e são apresentadas como tal. Os catalisadores são datas de conclusão primária que os patrocinadores registram nos protocolos do ClinicalTrials.gov, e essas datas costumam atrasar, por isso cada uma traz um nível de confiança (estimativas de protocolos de fase 3 recebem o nível medium) e um date_precision, e nenhuma é apresentada como compromisso. Cada linha tem um link para seu source_url, para que você possa verificar de novo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Com que frequência os dados são atualizados e qual edição eu recebo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O snapshot é reconstruído todo mês e cada compra baixa o mais recente. A edição atual é a 2026.11, atualizada em 2026-11-06. Cada arquivo traz scope_manifest.json, que registra a data da edição, o escopo e as contagens, e cada build falha se os arquivos empacotados não corresponderem a esse manifesto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os dados podem ser licenciados sem problemas, e o que posso fazer com eles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Todas as fontes primárias são do governo dos EUA ou de domínio público: ClinicalTrials.gov, openFDA, SEC EDGAR, GSRS/UNII. Nenhuma fonte com restrições de licença (DrugBank, ChEMBL, MedDRA) está incluída. A licença comercial cobre uma organização: uso interno, suas próprias aplicações e trabalhos derivados como dashboards e modelos são permitidos; revender ou redistribuir o próprio conjunto de dados, não. A licença vem dentro do arquivo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que vem na amostra gratuita?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os 150 catalisadores mais próximos vinculados a um ticker e as linhas de vinculação de asset_master por trás deles, em CSV, sob CC BY-NC 4.0 (uso não comercial). Está no Kaggle com um notebook inicial, no Hugging Face e no repositório do GitHub, para que você confira o esquema e a qualidade da vinculação antes de comprar."
       }
     },
     {
@@ -185,7 +319,7 @@
       "name": "Isto é recomendação de investimento?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. O CSA é informação, não recomendação de investimento. Datas estimadas de catalisadores, como datas de conclusão primária do protocolo, costumam atrasar e são classificadas por nível de confiança. Verifique qualquer informação relevante na URL da fonte de cada linha."
+        "text": "Não. CSA é um conjunto de dados: informação, não recomendação nem conselho para comprar, vender ou manter qualquer valor mobiliário. Veja o aviso acima e a licença incluída no arquivo."
       }
     }
   ],
@@ -316,6 +450,17 @@
     .pill.readout { color:var(--accent); }
     .pill.pdufa { color:var(--warn); }
     .conf { font-family:var(--font-mono); font-size:.68rem; color:var(--ink-3); }
+    .ftable td { white-space:normal; color:var(--ink-2); min-width:16rem; }
+    .ftable td:first-child { white-space:nowrap; min-width:0; color:var(--ink); }
+    .ftable code, .prose code { font-family:var(--font-mono); font-size:.85em; color:var(--ink-3); }
+    .ftable td:first-child code { color:var(--accent); }
+
+    /* prose sections */
+    .prose { max-width:900px; }
+    .prose p { color:var(--ink-2); font-size:.95rem; margin-bottom:16px; max-width:72ch; }
+    .prose p strong, .prose p b { color:var(--ink); }
+    .prose h3 { font-size:1.15rem; letter-spacing:-.01em; margin:34px 0 12px; }
+    .prose .flist { margin-bottom:8px; max-width:72ch; }
 
     /* pricing */
     .tiers { display:grid; grid-template-columns:1.1fr .9fr; gap:20px; }
@@ -344,7 +489,7 @@
     /* faq */
     .faq { display:flex; flex-direction:column; gap:16px; max-width:900px; }
     .qa { border:1px solid var(--line); border-left:3px solid var(--accent); background:var(--surface); border-radius:8px; padding:20px 22px; }
-    .qa h4 { font-size:1.02rem; font-weight:600; }
+    .qa h3 { font-size:1.02rem; font-weight:600; }
     .qa p { margin-top:8px; font-size:.9rem; color:var(--ink-2); }
     .qa code { font-family:var(--font-mono); font-size:.85em; color:var(--ink-3); }
 
@@ -379,7 +524,9 @@
 <span class="brand-tag">Clinical-Stage Asset Intelligence</span>
 </a>
 <nav>
+<a class="nav-link" href="#overview">Visão geral</a>
 <a class="nav-link" href="#method">Método</a>
+<a class="nav-link" href="#fields">Campos</a>
 <a class="nav-link" href="#calendar">Calendário</a>
 <a class="nav-link" href="#pricing">Preços</a>
 <a class="nav-link" href="#faq">Perguntas frequentes</a>
@@ -499,10 +646,32 @@
 <p class="hero-fine" style="margin-top:14px;">Escopo v1: ativos · patrocinados pela indústria · fase 3 · cardiometabolismo, oncologia, imunologia — 2.349 estudos → 1.888 ativos resolvidos.</p>
 </div>
 </section>
-<!-- 02 · Method / the moat -->
-<section class="sec-alt" id="method">
+<!-- 02 · What it is -->
+<section class="sec-alt" id="overview">
 <div class="container">
-<div class="plate"><span class="dot"></span><h2><span class="no">02</span> · Como vincula</h2><span class="line"></span><span>O diferencial</span></div>
+<div class="plate"><span class="dot"></span><h2><span class="no">02</span> · O que é</h2><span class="line"></span><span>Visão geral do conjunto de dados</span></div>
+<div class="prose">
+<p>CSA (Clinical-Stage Asset Intelligence) é um conjunto de dados de ativos farmacológicos em estudos ativos de fase 3 e das empresas listadas que os patrocinam. Ele parte do registro de estudos do <strong>ClinicalTrials.gov</strong>, identifica cada medicamento pela sua identidade de substância na FDA, resolve o patrocinador principal de cada estudo para um ticker listado, confere o ativo no <strong>openFDA / Drugs@FDA</strong> e acrescenta um calendário de catalisadores futuros: a data em que os resultados primários de cada estudo são esperados. Você recebe tabelas unidas que podem ser consultadas por ativo, estudo, patrocinador ou ticker, em vez de quatro registros públicos para conciliar por conta própria.</p>
+<p>O snapshot v1 tem escopo deliberadamente restrito. Ele cobre <strong>estudos intervencionais de fase 3, ativos e patrocinados pela indústria</strong>, em três áreas terapêuticas: cardiometabolismo, oncologia e imunologia. Estudos de fase 2 e outras áreas estão planejados, ainda não entregues. Dentro desse escopo, a edição atual resolve <strong>2.349 estudos</strong> em <strong>1.888 ativos farmacológicos</strong> e lista <strong>2.237 catalisadores futuros</strong>, dos quais <strong>988</strong> pertencem a um ativo cujo patrocinador do estudo é uma das <strong>128 empresas listadas</strong>.</p>
+<p>Todo catalisador da v1 é uma divulgação de resultados de estudo (<code>event_type = READOUT</code>). O calendário é datado a partir das datas estimadas de conclusão primária de protocolos ativos de fase 3 no ClinicalTrials.gov, atribuídas apenas ao ativo do braço experimental próprio do patrocinador. O esquema também define tipos de eventos regulatórios (<code>PDUFA</code>, <code>ADCOMM</code>, <code>CRL</code>, <code>APPROVAL_DECISION</code>), mas a v1 não traz linhas desses tipos, então o CSA não é um calendário de PDUFA nem de decisões da FDA. Os eventos de aprovação da FDA dos ativos resolvidos vêm em uma tabela separada, <code>regulatory_events</code>.</p>
+<p>A precisão vem antes da abrangência. Um vínculo ativo↔ticker errado é o erro caro, por isso pares ambíguos ficam retidos para revisão em vez de serem fundidos, e um patrocinador privado, acadêmico ou não listado nos EUA fica sem ticker em vez de receber um suposto. O resultado tem menos vínculos do que uma correspondência aproximada produziria, e cada um pode ser conferido na sua fonte.</p>
+<h3>Para quem é</h3>
+<ul class="flist">
+<li><b>Fundos e analistas focados em biotecnologia:</b> um calendário de catalisadores futuros vinculado a tickers negociáveis, pronto para cruzar com seus próprios dados de preços, carteiras ou pesquisa.</li>
+<li><b>Triagem orientada a eventos:</b> próximas divulgações de resultados de estudos de fase 3 como linhas estruturadas e com fonte, que você pode filtrar por data, ticker, precisão da data ou condição.</li>
+<li><b>Inteligência competitiva e de panorama:</b> mapas ativo ↔ patrocinador ↔ estudo em uma área terapêutica, que distinguem os medicamentos comparadores e de base do ativo próprio do patrocinador.</li>
+<li><b>Equipes de dados e ML:</b> um corpus construído apenas com fontes de domínio público para trabalhos de ML ou RAG sobre pipelines clínicos e seus patrocinadores listados.</li>
+<li><b>Equipes de produto:</b> a licença permite usar os dados dentro das suas próprias aplicações, inclusive comerciais, desde que o que você revenda não seja o próprio conjunto de dados.</li>
+</ul>
+<h3>O que não é</h3>
+<p>CSA não é recomendação de investimento, nem um feed em tempo real (é um snapshot mensal), nem um mapa completo do desenvolvimento de medicamentos: a v1 não tem estudos de fase 1 ou de fase 2 nem áreas terapêuticas além das três acima. As datas dos catalisadores são estimativas dos patrocinadores que costumam atrasar; elas têm nível de confiança e fonte, e nunca são apresentadas como compromissos.</p>
+</div>
+</div>
+</section>
+<!-- 03 · Method / the moat -->
+<section id="method">
+<div class="container">
+<div class="plate"><span class="dot"></span><h2><span class="no">03</span> · Como vincula</h2><span class="line"></span><span>O diferencial</span></div>
 <div class="cards">
 <div class="card">
 <div class="tag">Identidade do ativo</div>
@@ -525,10 +694,74 @@
 </div>
 </div>
 </section>
-<!-- 03 · Sample calendar -->
+<!-- 04 · Files and fields -->
+<section class="sec-alt" id="fields">
+<div class="container">
+<div class="plate"><span class="dot"></span><h2><span class="no">04</span> · Arquivos e campos</h2><span class="line"></span><span>Esquema</span></div>
+<div class="prose">
+<p>O snapshot é um único arquivo ZIP. Ele contém três tabelas, cada uma em CSV e em JSON orientado a registros, além de <code>scope_manifest.json</code> (o escopo declarado da edição, as contagens por área e as métricas de qualidade), um README com o dicionário de dados e o método, e a sua licença comercial. As tabelas se unem por <code>asset_id</code>, <code>nct_id</code> e <code>ticker</code>. As colunas principais estão listadas abaixo; a amostra gratuita usa uma parte delas, com uma única coluna de nome <code>asset</code> no lugar de <code>asset_id</code> e <code>asset_name</code>.</p>
+<h3>catalyst_calendar: uma linha por catalisador futuro</h3>
+</div>
+<div class="table-wrap">
+<table class="ftable">
+<thead><tr><th>Coluna</th><th>Conteúdo</th></tr></thead>
+<tbody>
+<tr><td><code>event_date</code></td><td>Data do catalisador (ISO <code>YYYY-MM-DD</code>). Uma data imprecisa é fixada no fim do período divulgado; veja <code>date_precision</code>.</td></tr>
+<tr><td><code>ticker</code></td><td>Ticker principal listado nos EUA do patrocinador do ativo.</td></tr>
+<tr><td><code>asset_id</code>, <code>asset_name</code></td><td>O ativo canônico ao qual o catalisador pertence e seu nome de exibição.</td></tr>
+<tr><td><code>event_type</code></td><td>Categoria do catalisador: <code>READOUT</code> (divulgação programada de resultados de estudo) em todas as linhas da v1.</td></tr>
+<tr><td><code>event_window</code></td><td>A data ou o período conforme registrado, como um único dia ou um mês.</td></tr>
+<tr><td><code>date_precision</code></td><td>Granularidade de <code>event_date</code>: <code>day</code>, <code>month</code>, <code>quarter</code>, <code>half</code> ou <code>year</code>.</td></tr>
+<tr><td><code>confidence</code></td><td>Nível de confiança da data (<code>high</code>, <code>medium</code>, <code>low</code>). Estimativas de protocolos de fase 3 recebem o nível <code>medium</code>.</td></tr>
+<tr><td><code>source</code></td><td>Canal de origem da data; <code>clinicaltrials</code> é uma estimativa de conclusão primária do protocolo, o canal por trás do calendário da v1.</td></tr>
+<tr><td><code>nct_id</code>, <code>source_url</code></td><td>O estudo do ClinicalTrials.gov por trás do catalisador e um link direto para a fonte primária, para nova verificação.</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose"><h3>asset_master: uma linha por ativo e estudo</h3></div>
+<div class="table-wrap">
+<table class="ftable">
+<thead><tr><th>Coluna</th><th>Conteúdo</th></tr></thead>
+<tbody>
+<tr><td><code>asset_id</code>, <code>asset_name</code></td><td>Grupo canônico do ativo, identificado pelo conjunto UNII de fração ativa registrado na FDA, e seu nome preferido.</td></tr>
+<tr><td><code>nct_id</code>, <code>phase</code>, <code>status</code></td><td>O estudo do ClinicalTrials.gov, sua fase e seu status de recrutamento.</td></tr>
+<tr><td><code>primary_completion</code></td><td>A data estimada de conclusão primária do estudo: a divulgação de resultados programada.</td></tr>
+<tr><td><code>conditions</code></td><td>As condições médicas que o estudo aborda.</td></tr>
+<tr><td><code>arm_role</code>, <code>sponsor_asset</code></td><td>O papel do ativo no estudo (experimental, comparador ativo ou placebo, outro) e se ele é o ativo experimental próprio do patrocinador principal.</td></tr>
+<tr><td><code>sponsor_raw</code>, <code>company_name</code></td><td>O patrocinador principal conforme registrado no ClinicalTrials.gov e a empresa listada à qual ele é resolvido.</td></tr>
+<tr><td><code>ticker</code>, <code>cik</code>, <code>match_type</code></td><td>Ticker listado e CIK da SEC (em branco para patrocinadores privados, acadêmicos ou não listados nos EUA), e como o patrocinador foi resolvido: pelo nome, por um alias, por meio de uma aquisição, ou não resolvido.</td></tr>
+<tr><td><code>approval_status</code>, <code>fda_application_number</code></td><td>Vinculação com a FDA a partir do openFDA: o status de aprovação e, para um ativo aprovado, o número da NDA ou BLA. Um ativo em fase clínica não tem, por definição, pedido junto à FDA.</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose">
+<h3>regulatory_events: eventos de aprovação da FDA</h3>
+<p>Uma linha por evento de aprovação da FDA associado a um ativo resolvido, a partir do Drugs@FDA: número do pedido (NDA ou BLA), o patrocinador registrado na FDA e seu ticker, tipo de evento, status, data e prioridade de revisão.</p>
+<h3>Contagem de linhas e última atualização</h3>
+</div>
+<div class="table-wrap">
+<table class="ftable">
+<thead><tr><th>Medida</th><th>Edição 2026.11</th></tr></thead>
+<tbody>
+<tr><td>Estudos de fase 3 resolvidos</td><td class="mono">2.349</td></tr>
+<tr><td>Ativos farmacológicos resolvidos</td><td class="mono">1.888</td></tr>
+<tr><td>Ativos do núcleo negociável (o ativo próprio do patrocinador, vinculado ao seu ticker listado)</td><td class="mono">607</td></tr>
+<tr><td>Catalisadores futuros</td><td class="mono">2.237</td></tr>
+<tr><td>Catalisadores vinculados ao ticker próprio do patrocinador do estudo</td><td class="mono">988</td></tr>
+<tr><td>Patrocinadores listados com um catalisador vinculado</td><td class="mono">128</td></tr>
+<tr><td>Fusões entre moléculas (controle de precisão)</td><td class="mono">0</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose" style="margin-top:18px;">
+<p>A edição <strong>2026.11</strong> foi atualizada em <strong>2026-11-06</strong> e publicada neste site em 2026-11-07. O snapshot é reconstruído todo mês e cada compra baixa o mais recente. Cada build recalcula as contagens principais a partir dos arquivos empacotados e falha se elas diferirem do próprio <code>scope_manifest.json</code> do arquivo. Os números desta página são atualizados à mão após cada edição, então por alguns dias depois de uma atualização podem ficar atrás do snapshot mais recente. As edições anteriores estão listadas no <a href="https://github.com/CSA-pub/CSA-public/blob/master/CHANGELOG.md" rel="noopener" style="color:var(--accent); text-decoration:underline;">changelog no GitHub</a>.</p>
+</div>
+</div>
+</section>
+<!-- 05 · Sample calendar -->
 <section id="calendar">
 <div class="container">
-<div class="plate"><span class="dot"></span><h2><span class="no">03</span> · O calendário (amostra)</h2><span class="line"></span><span>Linhas reais de v1</span></div>
+<div class="plate"><span class="dot"></span><h2><span class="no">05</span> · O calendário (amostra)</h2><span class="line"></span><span>Linhas reais de v1</span></div>
 <p style="color:var(--ink-2); max-width:60ch; margin-bottom:22px; font-size:.95rem;">Alguns catalisadores futuros reais do conjunto de dados. O snapshot completo traz <strong>2.237 eventos futuros</strong>, <strong>988</strong> deles vinculados a <strong>128 patrocinadores listados</strong>, cada um com nível de confiança e URL da fonte para nova verificação.</p>
 <div class="table-wrap">
 <table>
@@ -548,8 +781,9 @@
 </table>
 </div>
 <p style="text-align:center; margin-top:24px; font-size:.92rem; color:var(--ink-2);">
-        Teste antes: explore a <b>amostra gratuita de 150 catalisadores</b> no <a href="https://www.kaggle.com/datasets/dataengineered/csa-clinical-stage-asset-intelligence-sample" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Kaggle</a> ou no <a href="https://huggingface.co/datasets/Ichlibitiche/csa-clinical-stage-asset-intelligence-sample" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Hugging Face</a>.
+        Teste antes — explore a <b>amostra gratuita de 150 catalisadores</b> no <a href="https://www.kaggle.com/datasets/dataengineered/csa-clinical-stage-asset-intelligence-sample" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Kaggle</a> ou no <a href="https://huggingface.co/datasets/Ichlibitiche/csa-clinical-stage-asset-intelligence-sample" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Hugging Face</a>, ou baixe diretamente os arquivos CSV: o <a href="/samples/catalyst_calendar_sample.csv" style="color:var(--accent); text-decoration:underline;">calendário de catalisadores</a> e as <a href="/samples/asset_master_sample.csv" style="color:var(--accent); text-decoration:underline;">linhas de vinculação de ativos</a> por trás dele.
       </p>
+<p style="text-align:center; margin-top:10px; font-size:.88rem; color:var(--ink-3);">A amostra traz os 150 catalisadores mais próximos vinculados a um ticker, licenciados sob CC BY-NC 4.0 para uso não comercial.</p>
 <!-- BEGIN:hub-browse -->
 <p style="color:var(--ink-2); max-width:60ch; margin:26px 0 14px; font-size:.95rem;">Cada catalisador monitorado e cada patrocinador listado tem sua própria página vinculada à fonte.</p>
 <div class="cta-group">
@@ -559,10 +793,10 @@
 <!-- END:hub-browse -->
 </div>
 </section>
-<!-- 04 · Pricing -->
+<!-- 06 · Pricing -->
 <section class="sec-alt" id="pricing">
 <div class="container">
-<div class="plate"><span class="dot"></span><h2><span class="no">04</span> · Acesso</h2><span class="line"></span><span>Snapshot</span></div>
+<div class="plate"><span class="dot"></span><h2><span class="no">06</span> · Acesso</h2><span class="line"></span><span>Snapshot</span></div>
 <div class="tiers" style="grid-template-columns:1fr; max-width:760px; margin:0 auto;">
 <div class="tier feature">
 <div class="tier-label">Nível 1 · Snapshot self-service</div>
@@ -583,29 +817,37 @@
 </div>
 </div>
 <p style="text-align:center; margin-top:18px; color:var(--ink-2); font-size:.92rem;">Precisa de API ou de condições enterprise? <a href="#contact" onclick="presetTopic('API / Enterprise')" style="color:var(--accent);">Use o formulário.</a></p>
+<div class="prose" id="license" style="max-width:760px; margin:34px auto 0;">
+<h3>O que a licença permite</h3>
+<p>O snapshot vem com uma licença comercial perpétua, mundial e não exclusiva para uma organização. Você pode usar os dados internamente para qualquer finalidade lícita (pesquisa, análise, treinamento de ML, pesquisa de investimentos e due diligence), incorporá-los às suas próprias aplicações e serviços, inclusive comerciais, e publicar trabalhos derivados como filtros, dashboards, modelos e estatísticas agregadas.</p>
+<p>Você não pode revender nem redistribuir o conjunto de dados, ou parte substancial dele, como produto de dados independente, compartilhar os arquivos baixados fora da sua organização, nem remover os campos de procedência (<code>source_url</code>, <code>nct_id</code>, <code>fda_application_number</code> e o registro de edição em <code>scope_manifest.json</code>). Licenças para várias entidades, de API e de redistribuição são orçadas sob consulta pelo formulário abaixo. O texto completo da licença vem dentro do arquivo.</p>
+</div>
 <div class="advice" style="margin-top:28px;">
 <span class="mk">!</span>
 <p><b>Dados, não recomendação de investimento.</b> O CSA é informação, não uma recomendação para comprar, vender ou manter qualquer valor mobiliário. As datas estimadas dos catalisadores (por exemplo, datas de conclusão primária do protocolo) costumam atrasar e são classificadas por nível de confiança: verifique qualquer informação relevante na URL da fonte de cada linha antes de agir.</p>
 </div>
 </div>
 </section>
-<!-- 05 · FAQ -->
+<!-- 07 · FAQ -->
 <section id="faq">
 <div class="container">
-<div class="plate"><span class="dot"></span><h2><span class="no">05</span> · Perguntas frequentes</h2><span class="line"></span><span>A versão honesta</span></div>
+<div class="plate"><span class="dot"></span><h2><span class="no">07</span> · Perguntas frequentes</h2><span class="line"></span><span>A versão honesta</span></div>
 <div class="faq">
-<div class="qa"><h4>O que exatamente está incluído no snapshot v1?</h4><p>Estudos intervencionais de fase 3, ativos e patrocinados pela indústria, em cardiometabolismo, oncologia e imunologia: <b>2.349 estudos</b> resolvidos em <b>1.888 ativos</b>, <b>607</b> deles ativos próprios do patrocinador vinculados a um ticker listado, além de <b>2.237 catalisadores futuros</b>, <b>988</b> deles vinculados a <b>128 patrocinadores listados</b>. CSV + JSON com um manifesto de escopo. A fase 2 e mais áreas estão no roadmap.</p></div>
-<div class="qa"><h4>Como vocês garantem que o vínculo ativo↔ticker está correto?</h4><p>Os ativos são identificados pelo seu <b>conjunto UNII de frações ativas</b> registrado na FDA, não por correspondência aproximada de nomes, e uma verificação pós-agrupamento garante que <b>nenhum ativo abranja duas frações ativas diferentes</b>: auditado com <b>0 fusões entre moléculas</b> na execução completa. Pares incertos ficam retidos para revisão em vez de serem fundidos. A precisão é a garantia que importa; um vínculo errado é o erro caro.</p></div>
-<div class="qa"><h4>Os dados estão livres de restrições para licenciar e redistribuir?</h4><p>Sim. Todas as fontes primárias são do governo dos EUA / de domínio público: <code>ClinicalTrials.gov</code>, <code>openFDA</code>, <code>SEC EDGAR</code>, <code>GSRS/UNII</code>. Nenhuma fonte com restrições de licença (DrugBank, ChEMBL, MedDRA) está incluída. Sua licença comercial vem dentro do arquivo.</p></div>
-<div class="qa"><h4>As datas dos catalisadores são confiáveis?</h4><p>São estimativas, e são apresentadas como tal. Os catalisadores são datas de conclusão primária que os patrocinadores registram nos protocolos do ClinicalTrials.gov, e essas datas <b>costumam atrasar</b>; por isso cada uma recebe um nível de confiança (estimativas de protocolo de fase 3 recebem o nível <code>medium</code>) e um <code>date_precision</code>, e nenhuma é apresentada como compromisso. Cada linha aponta para sua <code>source_url</code> para que você possa verificar novamente.</p></div>
-<div class="qa"><h4>Isto é recomendação de investimento?</h4><p><b>Não.</b> O CSA é um conjunto de dados: informação, não recomendação nem aconselhamento. Veja o aviso acima e a licença dentro do arquivo.</p></div>
+<div class="qa"><h3>O que exatamente está incluído no snapshot v1?</h3><p>Estudos intervencionais de fase 3, ativos e patrocinados pela indústria, em cardiometabolismo, oncologia e imunologia: <b>2.349 estudos</b> resolvidos em <b>1.888 ativos</b>, <b>607</b> deles o ativo próprio do patrocinador vinculado a um ticker listado, além de <b>2.237 catalisadores futuros</b>, <b>988</b> deles vinculados a <b>128 patrocinadores listados</b>. Três tabelas (<code>asset_master</code>, <code>catalyst_calendar</code>, <code>regulatory_events</code>) em CSV e JSON, com um manifesto de escopo. A fase 2 e mais áreas terapêuticas estão planejadas, ainda não entregues.</p></div>
+<div class="qa"><h3>Como vocês garantem que o vínculo ativo↔ticker está correto?</h3><p>Os ativos são identificados pelo <b>conjunto UNII de fração ativa</b> registrado na FDA, não por correspondência aproximada de nomes, e uma salvaguarda após o agrupamento garante que <b>nenhum ativo abranja duas frações ativas diferentes</b>, com <b>0 fusões entre moléculas</b> na auditoria da execução completa. Pares incertos ficam retidos para revisão em vez de serem fundidos, e um patrocinador privado, acadêmico ou não listado nos EUA não recebe ticker em vez de um suposto. A precisão é a garantia que importa; um vínculo errado é o erro caro.</p></div>
+<div class="qa"><h3>O CSA é um calendário de PDUFA ou de decisões da FDA?</h3><p>Não, não na v1. Todo catalisador da v1 é uma divulgação de resultados de estudo (<code>event_type = READOUT</code>), datada a partir das datas estimadas de conclusão primária de protocolos ativos de fase 3 no ClinicalTrials.gov. O esquema define <code>PDUFA</code>, <code>ADCOMM</code>, <code>CRL</code> e <code>APPROVAL_DECISION</code>, mas a v1 não traz linhas desses tipos. Os eventos de aprovação da FDA dos ativos resolvidos estão na tabela separada <code>regulatory_events</code>.</p></div>
+<div class="qa"><h3>As datas dos catalisadores são confiáveis?</h3><p>São estimativas, e são apresentadas como tal. Os catalisadores são datas de conclusão primária que os patrocinadores registram nos protocolos do ClinicalTrials.gov, e essas datas <b>costumam atrasar</b>, por isso cada uma traz um nível de confiança (estimativas de protocolos de fase 3 recebem o nível <code>medium</code>) e um <code>date_precision</code>, e nenhuma é apresentada como compromisso. Cada linha tem um link para seu <code>source_url</code>, para que você possa verificar de novo.</p></div>
+<div class="qa"><h3>Com que frequência os dados são atualizados e qual edição eu recebo?</h3><p>O snapshot é reconstruído todo mês e cada compra baixa o mais recente. A edição atual é a <b>2026.11</b>, atualizada em 2026-11-06. Cada arquivo traz <code>scope_manifest.json</code>, que registra a data da edição, o escopo e as contagens, e cada build falha se os arquivos empacotados não corresponderem a esse manifesto.</p></div>
+<div class="qa"><h3>Os dados podem ser licenciados sem problemas, e o que posso fazer com eles?</h3><p>Todas as fontes primárias são do governo dos EUA ou de domínio público: <code>ClinicalTrials.gov</code>, <code>openFDA</code>, <code>SEC EDGAR</code>, <code>GSRS/UNII</code>. Nenhuma fonte com restrições de licença (DrugBank, ChEMBL, MedDRA) está incluída. A licença comercial cobre uma organização: uso interno, suas próprias aplicações e trabalhos derivados como dashboards e modelos são permitidos; revender ou redistribuir o próprio conjunto de dados, não. A licença vem dentro do arquivo.</p></div>
+<div class="qa"><h3>O que vem na amostra gratuita?</h3><p>Os 150 catalisadores mais próximos vinculados a um ticker e as linhas de vinculação de <code>asset_master</code> por trás deles, em CSV, sob CC BY-NC 4.0 (uso não comercial). Está no Kaggle com um notebook inicial, no Hugging Face e no repositório do GitHub, para que você confira o esquema e a qualidade da vinculação antes de comprar.</p></div>
+<div class="qa"><h3>Isto é recomendação de investimento?</h3><p><b>Não.</b> CSA é um conjunto de dados: informação, não recomendação nem conselho para comprar, vender ou manter qualquer valor mobiliário. Veja o aviso acima e a licença incluída no arquivo.</p></div>
 </div>
 </div>
 </section>
-<!-- 06 · Contact -->
+<!-- 08 · Contact -->
 <section class="sec-alt" id="contact">
 <div class="container" style="max-width:760px;">
-<div class="plate" style="justify-content:center;"><span class="dot"></span><h2><span class="no">06</span> · Contato</h2><span class="line"></span></div>
+<div class="plate" style="justify-content:center;"><span class="dot"></span><h2><span class="no">08</span> · Contato</h2><span class="line"></span></div>
 <p style="text-align:center; color:var(--ink-2); font-size:.92rem;">Acesso via API, mais cobertura, uma licença enterprise ou uma fatura: fale com a equipe em <span class="mono" style="color:var(--accent);" translate="no">csa@dataengineered.io</span> pelo formulário abaixo.</p>
 <form action="https://api.web3forms.com/submit" class="form" id="csaForm" method="POST" onsubmit="handleForm(event)" style="margin-top:26px;"><input name="lang" type="hidden" value="pt-BR"/>
 <input name="access_key" type="hidden" value="bf34ff48-fcc6-4823-b386-9ae3d0712797"/>
@@ -633,7 +875,7 @@
 <footer>
 <div class="foot">
 <div><strong>CSA</strong> — Clinical-Stage Asset Intelligence · © 2026 DataEngineered</div>
-<div><a href="#method">Método</a> · <a href="#calendar">Calendário</a> · <a href="#pricing">Preços</a> · <a href="#faq">Perguntas frequentes</a> · <a href="https://github.com/CSA-pub/CSA-public" rel="noopener">GitHub</a> · <a href="/sitemap.xml">Mapa do site</a></div>
+<div><a href="#overview">Visão geral</a> · <a href="#method">Método</a> · <a href="#fields">Campos</a> · <a href="#calendar">Calendário</a> · <a href="#pricing">Preços</a> · <a href="#faq">Perguntas frequentes</a> · <a href="https://github.com/CSA-pub/CSA-public" rel="noopener">GitHub</a> · <a href="/sitemap.xml">Mapa do site</a></div>
 </div>
 <div class="foot-strip">Dados, não recomendação de investimento. Construído inteiramente com fontes de domínio público (ClinicalTrials.gov, openFDA, SEC EDGAR, GSRS/UNII). Os números refletem a edição v1 2026.11.</div>
 <div class="catalog-line" style="text-align:center; margin-top:14px; font-size:0.85rem; opacity:0.85;"><a href="https://dataengineered.io/">Parte do catálogo DataEngineered →</a> · <a href="https://dataengineered.io/about">Sobre</a> · <a href="https://dataengineered.io/terms">Termos</a> · <a href="https://dataengineered.io/privacy">Privacidade</a> · <a href="https://dataengineered.io/refund-policy">Política de reembolso</a></div>
